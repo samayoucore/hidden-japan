@@ -1,0 +1,42 @@
+.about-page {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.about-section {
+  padding: 100px 0;
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.about-section__header {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 40px;
+  text-align: center;
+
+  @include ui-media-down(md) {
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+.about-section__title {
+  @include ui-section-title(16px);
+}
+
+.about-section__text {
+  margin: 0;
+  @include ui-body-text(18px, 140%, null, var(--color-text-muted));
+
+  @include ui-media-down(md) {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,56 @@
+.corporate-learning-stack {
+  background: var(--color-bg-secondary);
+}
+
+.corporate-learning-stack__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.corporate-learning-stack-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 56px;
+  min-height: 190px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg);
+
+  h3 {
+    @include ui-card-title(18px, -0.54px);
+    margin: 0;
+  }
+
+  @include ui-media-down(sm) {
+    gap: 32px;
+    min-height: auto;
+    padding: 24px;
+  }
+}
+
+.corporate-learning-stack-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background: var(--color-surface);
+    @include ui-tag-text;
+  }
+}

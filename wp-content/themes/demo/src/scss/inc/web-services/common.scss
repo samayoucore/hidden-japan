@@ -1,0 +1,53 @@
+.web-services-section {
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.web-services-section__title {
+  @include ui-section-title;
+}
+
+.web-services-section__text {
+  max-width: 780px;
+  margin: -24px auto 40px;
+  @include ui-body-text(18px, 140%, null, var(--color-text-muted));
+  text-align: center;
+
+  @include ui-media-down(md) {
+    margin: -12px 0 28px;
+    font-size: 16px;
+    text-align: left;
+  }
+}
+
+.web-services-card {
+  min-height: 220px;
+  padding: 28px;
+  border-radius: 18px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  h3 {
+    @include ui-card-title(20px, 0, var(--color-text));
+    margin: 0 0 24px;
+  }
+
+  p {
+    @include ui-body-text(15px, 140%, null, var(--color-text-muted));
+    margin: 0;
+  }
+}
+
+.web-services-section--muted .web-services-card {
+  background: var(--color-bg);
+}

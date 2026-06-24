@@ -1,0 +1,80 @@
+.kurs-page {
+  position: relative;
+  overflow-x: clip;
+  overflow-y: visible;
+  background: var(--color-bg);
+
+  .consultation-section {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+body.kurs-video-is-open,
+body.kurs-image-is-open {
+  overflow: hidden;
+}
+
+.kurs-section {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.kurs-section__title {
+  @include ui-section-title;
+}
+
+.kurs-section__text {
+  margin: 0 auto 40px;
+  @include ui-body-text(18px, 140%, null, var(--color-text-muted));
+  text-align: center;
+
+  @include ui-media-down(md) {
+    margin: -12px 0 28px;
+    font-size: 16px;
+    text-align: left;
+
+    br {
+      display: none;
+    }
+  }
+}
+
+.kurs-start-card button,
+.kurs-price-card button,
+.kurs-pricing__addons button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 14px;
+  background: var(--color-accent);
+  @include ui-button-text(16px, 600, -0.32px, var(--color-text));
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+
+  &:hover {
+    background: var(--color-fuji-violet);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.kurs-role-card,
+.kurs-custom-card,
+.kurs-price-card,
+.kurs-pricing__addons article {
+  border-radius: 16px;
+  background: var(--color-bg-secondary);
+}

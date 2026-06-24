@@ -1,0 +1,75 @@
+.custom-software-services {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg-secondary);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.custom-software-services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.custom-software-service-card {
+  min-height: 320px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+
+  @include ui-media-down(lg) {
+    min-height: auto
+  }
+
+  h3 {
+    @include ui-card-title;
+    margin: 0;
+  }
+
+  @include ui-media-down(lg) {
+    min-height: auto;
+  }
+}
+
+.custom-software-service-card__tags {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  span {
+    display: inline-flex;
+    width: fit-content;
+    padding: 12px 16px;
+    border-radius: 32px;
+    background: var(--color-bg-secondary);
+    @include ui-tag-text;
+  }
+
+  @include ui-media-down(md) {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

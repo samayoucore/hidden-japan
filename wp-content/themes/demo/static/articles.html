@@ -1,0 +1,679 @@
+<!doctype html>
+
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+
+    <link rel="stylesheet" href="assets/theme.min.css">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%230B0A06'/%3E%3Cpath%20d='M16%2040V18h6v8h20v-8h6v22h-6v-9H22v9h-6Z'%20fill='%23F9BD66'/%3E%3C/svg%3E">
+
+    <title>Ea commodo</title>
+
+    <script src="https://unpkg.com/imask"></script>
+  </head>
+
+  <body>
+    <header class="header" id="header">
+      <div class="container">
+        <a href="/" class="header__logo" aria-label="Hidden Japan, на главную">
+          <span>Hidden Japan</span>
+        </a>
+
+        <nav class="header__nav nav" aria-label="Основная навигация">
+          <div class="nav__list-wrapper">
+            <div class="nav__indicator" id="nav-indicator"></div>
+
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="projects.html" class="nav__link">Маршруты</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="services.html" class="nav__link">Услуги</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="/#how-it-works" class="nav__link">Как это работает</a>
+              </li>
+
+              <li class="nav__item">
+                <a href="about.html" class="nav__link">О проекте</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="header__actions">
+          <button class="header__route-button" type="button" data-modal-open="consultation">Подобрать маршрут</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="projects.html" class="mobile-nav__link">
+        <svg viewbox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6.5 9 4l6 2.5L20 4v13.5L15 20l-6-2.5L4 20V6.5Z"></path>
+
+          <path d="M9 4v13.5M15 6.5V20"></path>
+        </svg>
+
+        <span>Маршруты</span>
+      </a>
+
+      <a href="services.html" class="mobile-nav__link">
+        <svg viewbox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3.5 14.1 8l4.9.6-3.6 3.5.9 4.9-4.3-2.4L7.7 17l.9-4.9L5 8.6 9.9 8 12 3.5Z"></path>
+
+          <path d="M5 20h14"></path>
+        </svg>
+
+        <span>Услуги</span>
+      </a>
+
+      <a href="/#how-it-works" class="mobile-nav__link">
+        <svg viewbox="0 0 24 24" aria-hidden="true">
+          <circle cx="6" cy="7" r="2"></circle>
+
+          <circle cx="18" cy="17" r="2"></circle>
+
+          <path d="M8 7h5a3 3 0 0 1 3 3v4M16 17H9a3 3 0 0 1-3-3v-4"></path>
+        </svg>
+
+        <span>Как это</span>
+      </a>
+
+      <a href="about.html" class="mobile-nav__link">
+        <svg viewbox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5"></circle>
+
+          <path d="M12 10.5V17M12 7.2v.2"></path>
+        </svg>
+
+        <span>О проекте</span>
+      </a>
+    </nav>
+
+    <main class="articles-page" data-articles-page="">
+      <div class="articles-page__decor"></div>
+
+      <section class="articles-hero reveal">
+        <div class="container">
+          <nav class="articles-breadcrumbs">
+            <a href="/">Deserunt</a>
+
+            <span>›</span>
+
+            <span>Mollit anim</span>
+          </nav>
+
+          <h1 class="articles-hero__title">Id est</h1>
+
+          <p class="articles-hero__lead">Laborum lorem ipsum</p>
+
+          <p class="articles-hero__text">
+            Dolor sit amet consectetur adipiscing elit sed do eiusmod
+
+            <br>
+
+            Tempor incididunt ut labore et
+          </p>
+        </div>
+      </section>
+
+      <section class="articles-catalog reveal" data-articles-catalog="">
+        <div class="container">
+          <div class="articles-toolbar">
+            <label class="articles-search">
+              <input type="text" placeholder="Officia" autocomplete="off" data-articles-search="">
+
+              <span class="articles-search__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewbox="0 0 16 16" fill="none">
+                  <path d="M7.4 12.2C10.0509 12.2 12.2 10.0509 12.2 7.4C12.2 4.74903 10.0509 2.6 7.4 2.6C4.74903 2.6 2.6 4.74903 2.6 7.4C2.6 10.0509 4.74903 12.2 7.4 12.2Z" stroke="currentColor" stroke-width="1.6"></path>
+
+                  <path d="M10.9 10.9L13.4 13.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                </svg>
+              </span>
+
+              <button class="articles-search__clear" type="button" data-articles-search-clear="">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 14 14" fill="none">
+                  <path d="M3.2 3.2L10.8 10.8M10.8 3.2L3.2 10.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+                </svg>
+              </button>
+            </label>
+
+            <div class="articles-switch" data-articles-switch="">
+              <span class="articles-switch__indicator" data-articles-switch-indicator=""></span>
+
+              <button class="is-active" type="button" data-articles-view="articles">Ex</button>
+
+              <button type="button" data-articles-view="videos">Ea</button>
+            </div>
+          </div>
+
+          <div class="articles-catalog__panels">
+            <div class="articles-panel is-active" data-articles-panel="articles">
+              <div class="articles-grid" data-articles-list="articles">
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Commodo consequat duis</time>
+
+                    <span class="article-card__title">Aute irure dolor in reprehenderit in voluptate velit</span>
+
+                    <span class="article-card__text">Esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Mollit anim id</time>
+
+                    <span class="article-card__title">Est laborum lorem ipsum dolor sit</span>
+
+                    <span class="article-card__text">Amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Aliqua ut enim</time>
+
+                    <span class="article-card__title">Ad minim veniam quis nostrud exercitation ullamco</span>
+
+                    <span class="article-card__text">Laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Voluptate velit esse</time>
+
+                    <span class="article-card__title">Cillum dolore eu fugiat nulla pariatur</span>
+
+                    <span class="article-card__text">Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card article-card--wide" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-wide-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Est laborum lorem</time>
+
+                    <span class="article-card__title">Ipsum dolor sit amet consectetur adipiscing elit sed</span>
+
+                    <span class="article-card__text">Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Laboris nisi ut</time>
+
+                    <span class="article-card__title">Aliquip ex ea commodo consequat duis aute</span>
+
+                    <span class="article-card__text">Irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Pariatur excepteur sint</time>
+
+                    <span class="article-card__title">Occaecat cupidatat non proident</span>
+
+                    <span class="article-card__text">Sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Amet consectetur adipiscing</time>
+
+                    <span class="article-card__title">Elit sed do eiusmod tempor incididunt</span>
+
+                    <span class="article-card__text">Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card article-card--wide" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-wide-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Laboris nisi ut</time>
+
+                    <span class="article-card__title">Aliquip ex ea commodo consequat</span>
+
+                    <span class="article-card__text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Fugiat nulla pariatur</time>
+
+                    <span class="article-card__title">Excepteur sint occaecat cupidatat non</span>
+
+                    <span class="article-card__text">Proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Dolor sit amet</time>
+
+                    <span class="article-card__title">Consectetur adipiscing elit sed do eiusmod tempor</span>
+
+                    <span class="article-card__text">Incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Ullamco laboris nisi</time>
+
+                    <span class="article-card__title">Ut aliquip ex ea</span>
+
+                    <span class="article-card__text">Commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Nulla pariatur excepteur</time>
+
+                    <span class="article-card__title">Sint occaecat cupidatat non proident sunt</span>
+
+                    <span class="article-card__text">In culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Adipiscing elit sed</time>
+
+                    <span class="article-card__title">Do eiusmod tempor incididunt</span>
+
+                    <span class="article-card__text">Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card article-card--wide" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-wide-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Ullamco laboris nisi</time>
+
+                    <span class="article-card__title">Ut aliquip ex ea commodo</span>
+
+                    <span class="article-card__text">Consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu</span>
+                  </span>
+                </a>
+
+                <a href="article-detail.html" class="article-card" data-articles-item="">
+                  <img class="article-card__image" src="assets/images/articles/article-placeholder.png" alt="">
+
+                  <span class="article-card__body">
+                    <time class="article-card__date">Fugiat nulla pariatur</time>
+
+                    <span class="article-card__title">Excepteur sint occaecat cupidatat non</span>
+
+                    <span class="article-card__text">Proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum</span>
+                  </span>
+                </a>
+              </div>
+
+              <p class="articles-empty" data-articles-empty="articles">Dolor sit amet consectetur adipiscing elit</p>
+
+              <nav class="articles-pagination" data-articles-pagination="articles"></nav>
+            </div>
+
+            <div class="articles-panel" data-articles-panel="videos">
+              <div class="articles-video-grid" data-articles-list="videos">
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-new-prev-1.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:12:40</span>
+
+                    <span class="articles-video-card__title">Sed do eiusmod tempor incididunt</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-new-prev-2.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:09:18</span>
+
+                    <span class="articles-video-card__title">Ut labore et dolore</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-new-prev-3.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:15:06</span>
+
+                    <span class="articles-video-card__title">Magna aliqua ut enim ad</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-img-1.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:07:52</span>
+
+                    <span class="articles-video-card__title">Minim veniam quis nostrud exercitation ullamco</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-img-2.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:10:24</span>
+
+                    <span class="articles-video-card__title">Laboris nisi ut aliquip ex ea commodo consequat duis</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-img-3.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:11:35</span>
+
+                    <span class="articles-video-card__title">Aute irure dolor in reprehenderit</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-img-4.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:13:11</span>
+
+                    <span class="articles-video-card__title">In voluptate velit esse cillum</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-img-5.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:08:46</span>
+
+                    <span class="articles-video-card__title">Dolore eu fugiat nulla</span>
+                  </span>
+                </button>
+
+                <button class="articles-video-card" type="button" data-articles-item="" data-case-video-id="c05eb8987fee183eafade452aafead69">
+                  <img class="articles-video-card__image" src="assets/images/case-images/case-new-prev-1.png" alt="">
+
+                  <span class="articles-video-card__filter"></span>
+
+                  <span class="articles-video-card__play">
+                    <img src="assets/images/articles-inner/video-btn-bg.png" alt="">
+                  </span>
+
+                  <span class="articles-video-card__body">
+                    <span class="articles-video-card__duration">00:14:03</span>
+
+                    <span class="articles-video-card__title">Pariatur excepteur sint occaecat cupidatat</span>
+                  </span>
+                </button>
+              </div>
+
+              <p class="articles-empty" data-articles-empty="videos">Non proident sunt in culpa qui</p>
+
+              <nav class="articles-pagination" data-articles-pagination="videos"></nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="case-video-modal" data-case-video-modal="">
+        <button class="case-video-modal__close" type="button" data-case-video-close="">&times;</button>
+
+        <div class="case-video-modal__inner">
+          <iframe data-case-video-frame="" src="" allow="clipboard-write; autoplay" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="case-image-modal" data-case-image-modal="">
+        <button class="case-image-modal__close" type="button" data-case-image-close="">&times;</button>
+
+        <div class="case-image-modal__inner">
+          <img src="" alt="" data-case-image-modal-img="">
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__panel">
+          <div class="footer__brand">
+            <a href="/" class="footer__logo" aria-label="Hidden Japan, на главную">Hidden Japan</a>
+
+            <p>Авторские маршруты по необычной Японии: тихие города, ночные улицы,
+          горные храмы, поезда, онсэны и паузы, которые не хочется ускорять.</p>
+          </div>
+
+          <div class="footer__cta">
+            <span>旅の余白</span>
+
+            <h2>Начнём с настроения?</h2>
+
+            <button type="button" data-modal-open="consultation">Подобрать маршрут</button>
+          </div>
+
+          <nav class="footer__nav" aria-label="Навигация в футере">
+            <a href="projects.html">Маршруты</a>
+
+            <a href="services.html">Услуги</a>
+
+            <a href="/#how-it-works">Как это работает</a>
+
+            <a href="about.html">О проекте</a>
+          </nav>
+
+          <div class="footer__contacts">
+            <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+
+            <a href="mailto:hello@hidden-japan.example">hello@hidden-japan.example</a>
+
+            <span>Онлайн-консультации из любой точки мира</span>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© Hidden Japan</span>
+
+          <span>FUJI · YAMANASHI · TOKYO · KISO</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-container">
+        <button class="modal-close" id="closeModal" aria-label="Закрыть форму">&times;</button>
+
+        <div id="formState" class="modal-content">
+          <p class="modal-title">Подобрать маршрут</p>
+
+          <p class="modal-subtitle">Расскажите, какую Японию вы хотите почувствовать. Без файлов и лишних
+        вложений — достаточно пары слов о датах, темпе и настроении.</p>
+
+          <form id="consultationForm" novalidate>
+            <div class="form-grid">
+              <div class="form-left">
+                <div class="input-group">
+                  <input type="text" name="NAME" placeholder="Имя*" data-required="true">
+
+                  <span class="error-text">Укажите имя</span>
+                </div>
+
+                <div class="input-group">
+                  <input type="text" name="PHONE" placeholder="+7 (___) ___-__-__*" data-required="true">
+
+                  <span class="error-text">Укажите телефон</span>
+                </div>
+
+                <div class="input-group">
+                  <input type="email" name="EMAIL" placeholder="E-mail*" data-required="true">
+
+                  <span class="error-text">Укажите корректный e-mail</span>
+                </div>
+
+                <div class="input-group">
+                  <input type="text" name="COMPANY" placeholder="Даты или сезон">
+                </div>
+              </div>
+
+              <div class="form-right">
+                <div class="input-group full-height">
+                  <textarea name="MESSAGE" placeholder="Например: хочу ночной Токио, пару дней в горах, онсэн и не очень плотный график"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="checkbox-group">
+              <label class="checkbox-container">
+                <input type="checkbox" name="AGREEMENT" id="agreement">
+
+                <span class="checkmark"></span>
+
+                <span class="checkbox-label">Я согласен с обработкой данных и хочу получить предложение по маршруту.</span>
+              </label>
+
+              <span class="error-text">Подтвердите согласие</span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="submit-btn">Отправить запрос</button>
+            </div>
+
+            <input type="hidden" name="SERVICE_TITLE" id="serviceTitleInput" value="">
+          </form>
+        </div>
+
+        <div id="successState" class="modal-content" style="display: none">
+          <div class="success-wrapper">
+            <div class="success-icon">
+              <svg width="100" height="100" viewbox="0 0 100 100" fill="none">
+                <path d="M50 9L60.6 35.9L89 38.1L67.3 56.7L74 84.5L50 69.4L26 84.5L32.7 56.7L11 38.1L39.4 35.9L50 9Z" fill="#F9BD66"></path>
+              </svg>
+            </div>
+
+            <div class="modal-title">
+              Запрос ушёл
+
+              <br>
+
+              <strong>в маршрутную комнату</strong>
+            </div>
+
+            <p class="modal-subtitle">Мы свяжемся с вами и предложим первые идеи для поездки.</p>
+
+            <div class="swipe-container" id="swipeContainer">
+              <div class="swipe-track">
+                <span class="swipe-text">Вернуться к форме</span>
+
+                <div class="swipe-handle" id="swipeHandle">
+                  <svg width="28" height="28" viewbox="0 0 28 28" fill="none">
+                    <path d="M10.5 21L17.5 14L10.5 7" stroke="#F9BD66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/vendor.min.js"></script>
+
+    <script src="assets/theme.min.js"></script>
+  </body>
+</html>

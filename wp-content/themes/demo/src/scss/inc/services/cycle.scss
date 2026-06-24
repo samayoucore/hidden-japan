@@ -1,0 +1,224 @@
+.services-cycle {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.services-cycle__title {
+  @include ui-section-title(82px);
+
+  @include ui-media-down(lg) {
+    font-size: 34px;
+    margin-bottom: 40px;
+  }
+
+  @include ui-media-down(md) {
+    text-align: left;
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+}
+
+.services-cycle__timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0;
+  margin-top: 50px;
+
+  @include ui-media-down(xl) {
+    margin-top: 0;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    top: 157px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    border-radius: 18px;
+    background: var(--color-surface);
+  }
+
+  @include ui-media-down(xl) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.services-cycle-step {
+  position: relative;
+  display: grid;
+  grid-template-rows: 130px 29px 44px 38px 145px;
+  min-width: 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 1px;
+    background: var(--color-surface);
+    z-index: 1;
+  }
+
+  &:last-child::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 1px;
+    background: var(--color-surface);
+    z-index: 1;
+  }
+
+  &--top {
+    .services-cycle-step__content {
+      grid-row: 1;
+      align-self: end;
+
+      @include ui-media-down(md) {
+        align-self: flex-start;
+      }
+    }
+
+    .services-cycle-step__bar {
+      grid-row: 3;
+    }
+  }
+
+  &--bottom {
+    .services-cycle-step__bar {
+      grid-row: 3;
+    }
+
+    .services-cycle-step__content {
+      grid-row: 5;
+      align-self: start;
+    }
+  }
+
+  @include ui-media-down(xl) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    padding: 0;
+    border-radius: 14px;
+    background: var(--color-bg-secondary);
+
+    &::before,
+    &:last-child::after {
+      display: none;
+    }
+
+    &--top,
+    &--bottom {
+      .services-cycle-step__bar {
+        order: 0;
+      }
+
+      .services-cycle-step__content {
+        order: 1;
+      }
+    }
+  }
+}
+
+.services-cycle-step__content {
+  position: relative;
+  z-index: 3;
+  margin: 0 5px;
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  h3 {
+    @include ui-type(20px, 700, 110%, -0.4px, var(--color-text));
+  }
+
+  p {
+    @include ui-body-text(14px, 125%, -0.56px, var(--color-text-muted));
+    margin: 0;
+  }
+
+  span {
+    @include ui-tag-text;
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+    padding: 4px 8px;
+    border-radius: 100px;
+    max-width: fit-content;
+  }
+
+  @include ui-media-down(xl) {
+    flex: 1;
+    min-height: 0;
+    margin: 0;
+    border-radius: 0 0 14px 14px;
+    background: transparent;
+  }
+}
+
+.services-cycle-step__bar {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 6px 4px;
+  border-radius: 15px;
+  background: var(--color-accent);
+  @include ui-type(24px, 400, 110%, -0.48px, var(--color-text));
+  gap: 8px;
+
+  @include ui-media-down(xl) {
+    margin: 0;
+    border-radius: 14px 14px 0 0;
+  }
+
+  @include ui-media-down(md) {
+    justify-content: start;
+    padding: 10px;
+  }
+
+  @include ui-media-down(sm) {
+    font-size: 17px;
+  }
+}

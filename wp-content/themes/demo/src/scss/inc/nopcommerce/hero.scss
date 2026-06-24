@@ -1,0 +1,21 @@
+.nopcommerce-hero__logo-wrap {
+  display: block;
+  margin-top: 12px;
+}
+
+.nopcommerce-hero__logo {
+  display: block;
+  width: 100%;
+  max-width: 426px;
+  height: auto;
+  margin: 0 auto;
+
+  @include ui-media-down(md) {
+    margin-left: 0;
+  }
+}
+
+.nopcommerce-hero__visual {
+  width: 100%;
+  max-width: 620px;
+}

@@ -1,0 +1,38 @@
+.services-page {
+  .services {
+    position: relative;
+    z-index: 2;
+    padding: 46px 0 100px;
+
+    @include ui-media-down(xl) {
+      padding: 36px 0 80px;
+    }
+
+    @include ui-media-down(lg) {
+      padding: 30px 0 60px;
+    }
+  }
+
+  .services__header {
+    display: none;
+  }
+
+  .service-card__btn--details {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+
+    .service-card__btn-arrow {
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      .service-card__btn-arrow {
+        transform: translateX(6px);
+      }
+    }
+  }
+}

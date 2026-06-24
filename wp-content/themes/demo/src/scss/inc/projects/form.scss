@@ -1,0 +1,60 @@
+.projects-page {
+  .consultation-section {
+    position: relative;
+    z-index: 2;
+    padding: 16px 0 100px;
+    background: transparent;
+
+    > .container {
+      width: auto;
+      max-width: none;
+      margin-right: 160px;
+      margin-left: 160px;
+      padding: 64px 20px;
+      border-radius: 20px;
+      background: var(--color-surface);
+    }
+
+    .consultation-block {
+      max-width: 1062px;
+      margin: 0 auto;
+    }
+  }
+
+  @include ui-media-down(xxl) {
+    .consultation-section > .container {
+      margin-right: 100px;
+      margin-left: 100px;
+    }
+  }
+
+  @include ui-media-down(xl) {
+    .consultation-section {
+      padding-bottom: 80px;
+
+      > .container {
+        margin-right: 52px;
+        margin-left: 52px;
+        padding-top: 56px;
+        padding-bottom: 56px;
+      }
+    }
+  }
+
+  @include ui-media-down(lg) {
+    .consultation-section {
+      padding-bottom: 60px;
+
+      > .container {
+        margin-right: 16px;
+        margin-left: 16px;
+      }
+    }
+  }
+
+  @include ui-media-down(sm) {
+    .consultation-section > .container {
+      padding: 40px 16px;
+    }
+  }
+}

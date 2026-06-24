@@ -1,0 +1,430 @@
+.kurs-capabilities {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.kurs-capabilities__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.kurs-feature-card {
+  position: relative;
+  grid-column: span 5;
+  display: flex;
+  flex-direction: column;
+  min-height: 504px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--color-surface);
+
+  ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    @include ui-body-text;
+  }
+
+  @include ui-media-down(lg) {
+    grid-column: span 1;
+    min-height: 430px;
+  }
+
+  @include ui-media-down(sm) {
+    grid-column: 1 / -1;
+    min-height: 0;
+  }
+}
+
+.kurs-feature-card--wide {
+  grid-column: span 7;
+
+  @include ui-media-down(lg) {
+    grid-column: span 1;
+  }
+
+  @include ui-media-down(sm) {
+    grid-column: 1 / -1;
+  }
+}
+
+.kurs-feature-card__body {
+  position: relative;
+  z-index: 3;
+  padding: 32px 32px 55px;
+
+  h3 {
+    margin: 0 0 8px;
+    @include ui-card-title;
+  }
+
+  p {
+    margin: 0;
+    @include ui-body-text;
+  }
+
+  @include ui-media-down(xl) {
+    padding: 32px 32px 0px 32px;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 28px 28px 16px;
+  }
+
+  @include ui-media-down(sm) {
+    padding: 24px 24px 12px;
+  }
+}
+
+.kurs-feature-card__visual {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  min-height: 250px;
+  margin-top: auto;
+
+  @include ui-media-down(xl) {
+    min-height: 0;
+  }
+
+  @include ui-media-down(lg) {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 24px 28px 0;
+  }
+
+  @include ui-media-down(sm) {
+    min-height: 0;
+    padding: 24px 24px 0;
+  }
+}
+
+.kurs-feature-card--wide {
+  .kurs-feature-card__visual {
+    min-height: 275px;
+
+    @include ui-media-down(lg) {
+      min-height: 190px;
+    }
+
+    @include ui-media-down(md) {
+      min-height: 210px;
+    }
+
+    @include ui-media-down(sm) {
+      min-height: 0;
+    }
+  }
+}
+
+.kurs-feature-card__mockup {
+  position: absolute;
+  display: block;
+  height: auto;
+  max-width: calc(100% - 64px);
+  cursor: zoom-in;
+  user-select: none;
+  object-fit: contain;
+  object-position: bottom center;
+
+  @include ui-media-down(lg) {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: 100%;
+    max-width: 100%;
+    max-height: 210px;
+    margin: 0 auto;
+    object-fit: contain;
+    transform: none;
+  }
+
+  @include ui-media-down(md) {
+    max-height: 220px;
+  }
+
+  @include ui-media-down(sm) {
+    max-height: 300px;
+  }
+}
+
+.kurs-feature-card--create,
+.kurs-feature-card--integration {
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    pointer-events: none;
+  }
+
+  .kurs-feature-card__body,
+  .kurs-feature-card__visual {
+    position: relative;
+    z-index: 2;
+  }
+
+  @include ui-media-down(lg) {
+    &::before {
+      display: none;
+    }
+  }
+}
+
+.kurs-feature-card--integration {
+  &::before {
+    background-position: right bottom;
+  }
+}
+
+.kurs-feature-card--create {
+  &::before {
+    background-image: url("../assets/images/kurs/cap-bg-1.png");
+    background-position: bottom right;
+
+    @include ui-media-down(xl) {
+      background-position: bottom -50px right -150px;
+    }
+  }
+
+  .kurs-feature-card__mockup {
+    left: 32px;
+    bottom: 0;
+    width: clamp(390px, 72%, 560px);
+    max-width: calc(100% - 64px);
+
+    @include ui-media-down(xl) {
+      width: clamp(340px, 68%, 500px);
+      max-width: calc(100% - 56px);
+    }
+
+    @include ui-media-down(lg) {
+      right: auto;
+      bottom: auto;
+      left: auto;
+      width: 100%;
+      max-width: 100%;
+      transform: none;
+    }
+  }
+}
+
+.kurs-feature-card--integration {
+  &::before {
+    background-image: url("../assets/images/kurs/cap-bg-2.png");
+    background-position: right bottom;
+
+    @include ui-media-down(xl) {
+      background-position: bottom -50px right -150px;
+    }
+  }
+
+  .kurs-feature-card__mockup {
+    left: 32px;
+    bottom: 0;
+    width: clamp(390px, 72%, 560px);
+    max-width: calc(100% - 64px);
+
+    @include ui-media-down(xl) {
+      width: clamp(340px, 68%, 500px);
+      max-width: calc(100% - 56px);
+    }
+
+    @include ui-media-down(lg) {
+      right: auto;
+      bottom: auto;
+      left: auto;
+      width: 100%;
+      max-width: 100%;
+      transform: none;
+    }
+  }
+}
+
+.kurs-feature-card--analytics,
+.kurs-feature-card--mobile {
+  .kurs-feature-card__mockup {
+    left: 50%;
+    bottom: 0;
+    width: calc(100% - 64px);
+    transform: translateX(-50%);
+
+    @include ui-media-down(lg) {
+      left: auto;
+      bottom: auto;
+      width: 100%;
+      transform: none;
+    }
+  }
+}
+
+.kurs-capabilities__banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 189px;
+  margin-top: 16px;
+  padding: 32px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: linear-gradient(120deg, var(--color-fuji-blue) 27.25%, var(--color-accent) 87.45%);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/images/kurs/cap-bg-3.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: auto 100%;
+    pointer-events: none;
+
+    @media (max-width: 1600px) {
+      background-image: none;
+    }
+  }
+
+  > div {
+    position: relative;
+    z-index: 2;
+  }
+
+  h3 {
+    margin: 0 0 12px;
+    @include ui-card-title;
+    color: var(--color-text);
+  }
+
+  p {
+    margin: 0 0 10px;
+    @include ui-body-text;
+    color: var(--color-text);
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 20px;
+    @include ui-body-text;
+    color: var(--color-text);
+  }
+
+  @include ui-media-down(lg) {
+    &::before {
+      display: none;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    padding: 24px;
+  }
+}
+
+.kurs-image-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 52px;
+  background: rgba(8, 13, 28, 0.82);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+
+  &.is-open {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  @include ui-media-down(md) {
+    padding: 20px;
+  }
+}
+
+.kurs-image-modal__close {
+  position: fixed;
+  right: 34px;
+  top: 28px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  color: var(--color-fuji-blue);
+  font-size: 40px;
+  line-height: 1;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease;
+
+  &:hover {
+    background: var(--color-accent);
+    color: var(--color-text);
+  }
+
+  @include ui-media-down(sm) {
+    right: 16px;
+    top: 16px;
+    width: 44px;
+    height: 44px;
+    font-size: 32px;
+  }
+}
+
+.kurs-image-modal__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+
+  img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    border-radius: 20px;
+    object-fit: contain;
+    cursor: zoom-out;
+    box-shadow: 0 32px 90px rgba(0, 0, 0, 0.4);
+    -webkit-user-drag: none;
+    user-drag: none;
+  }
+
+  @include ui-media-down(sm) {
+    img {
+      border-radius: 14px;
+    }
+  }
+}

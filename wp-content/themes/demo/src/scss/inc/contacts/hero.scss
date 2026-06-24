@@ -1,0 +1,261 @@
+.contacts-page {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg);
+
+  .container {
+    @include ui-media-down(md) {
+      align-items: start;
+    }
+  }
+
+  &__decor {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 1px solid rgba(246, 233, 214, 0.24);
+      border-radius: 50%;
+    }
+
+    &::before {
+      top: 118px;
+      width: 2100px;
+      height: 2100px;
+    }
+
+    &::after {
+      top: 600px;
+      width: 1500px;
+      height: 1500px;
+    }
+  }
+}
+
+.contacts-hero {
+  position: relative;
+  z-index: 2;
+  padding: 164px 0 40px;
+
+  @include ui-media-down(xl) {
+    padding-top: 146px;
+  }
+
+  @include ui-media-down(md) {
+    padding: 116px 0 28px;
+  }
+}
+
+.contacts-breadcrumbs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+  margin-bottom: 40px;
+  overflow: hidden;
+  white-space: nowrap;
+  @include ui-type(14px, 400, 100%, -0.28px, var(--color-text-muted));
+
+  > * {
+    flex: 0 0 auto;
+  }
+
+  a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+
+  > :last-child {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--color-accent);
+  }
+
+  @include ui-media-down(md) {
+    justify-content: flex-start;
+    margin-bottom: 24px;
+  }
+}
+
+.contacts-hero__title {
+  @include ui-page-title;
+  text-align: center;
+  margin-bottom: 88px;
+
+  @include ui-media-down(xl) {
+    margin-bottom: 58px;
+  }
+
+  @include ui-media-down(md) {
+    text-align: left;
+    margin-bottom: 34px;
+  }
+}
+
+.contacts-info {
+  display: grid;
+  grid-template-columns: minmax(522px, 1.55fr) repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  @include ui-media-down(xxl) {
+    grid-template-columns: minmax(360px, 1.45fr) repeat(3, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(xl) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contacts-info-card {
+  min-height: 208px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg-secondary);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 34px;
+
+  &--soft {
+    background: var(--color-surface);
+  }
+
+  &__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &__title {
+    @include ui-card-title;
+    margin: 0;
+
+    @include ui-media-down(lg) {
+      br {
+        display: none;
+      }
+    }
+  }
+
+  &__icon {
+    // flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__body {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  &__body--phones {
+    flex-wrap: nowrap;
+  }
+
+  &__phone,
+  &__link {
+    @include ui-type(20px, 600, 110%, -0.4px, var(--color-text));
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+
+  &__phone {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    white-space: nowrap;
+
+    p {
+      @include ui-body-text(14px, 125%, -0.28px, var(--color-text-muted));
+      margin-bottom: 0;
+    }
+  }
+
+  &__address {
+    @include ui-type(18px, 600, 110%, -0.36px, var(--color-text));
+    margin: 0;
+  }
+
+  @include ui-media-down(xxl) {
+    padding: 28px;
+
+    &__phone,
+    &__link {
+      font-size: 16px;
+    }
+
+    &__address {
+      font-size: 16px;
+    }
+  }
+
+  @include ui-media-down(md) {
+    min-height: 180px;
+    padding: 24px;
+    gap: 26px;
+
+    &__title {
+      font-size: 22px;
+    }
+
+    &__body--phones {
+      flex-wrap: wrap;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    min-height: 0;
+
+    &__body--phones {
+      gap: 16px;
+    }
+  }
+}
+
+.contacts-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  &__link {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+}

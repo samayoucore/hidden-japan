@@ -1,0 +1,153 @@
+.mobile-apps-pricing {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.mobile-apps-pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.mobile-apps-price-card {
+  grid-column: span 2;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg-secondary);
+
+  &:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+
+  h3 {
+    @include ui-card-title;
+    margin-bottom: 24px;
+  }
+
+  strong {
+    display: block;
+    @include ui-type(32px, 700, 110%, null, var(--color-text));
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    padding-left: 34px;
+    @include ui-body-text;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 24px;
+      height: 24px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath opacity='0.4' d='M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.5 12L10.5 15L16.5 9' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    }
+  }
+
+  &--accent {
+    background: var(--color-surface);
+  }
+
+  @include ui-media-down(lg) {
+    grid-column: span 3;
+
+    &:nth-child(n + 4) {
+      grid-column: span 3;
+    }
+  }
+
+  @include ui-media-down(md) {
+    grid-column: 1 / -1;
+
+    &:nth-child(n + 4) {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.mobile-apps-pricing__note {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-top: 16px;
+  padding: 32px;
+  border-radius: 16px;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  text-decoration: none;
+
+  span {
+    @include ui-type(24px, 700, 120%, -0.96px, var(--color-text-muted));
+
+    @include ui-media-down(xl) {
+      font-size: 22px;
+      letter-spacing: -0.88px;
+    }
+
+    @include ui-media-down(lg) {
+      font-size: 20px;
+      letter-spacing: -0.8px;
+
+      br {
+        display: none;
+      }
+    }
+
+    @include ui-media-down(md) {
+      font-size: 18px;
+      letter-spacing: -0.72px;
+    }
+
+    @include ui-media-down(sm) {
+      font-size: 16px;
+      letter-spacing: -0.64px;
+    }
+  }
+
+  svg {
+    transition: transform 0.3s ease;
+  }
+
+  &:hover svg {
+    transform: translateX(8px);
+  }
+
+  @include ui-media-down(md) {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,129 @@
+.web-services-solutions {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.web-services-solutions__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 60px;
+
+  p {
+    margin: 0;
+  }
+
+  .web-services-section__title,
+  .web-services-section__text {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+}
+
+.web-services-solutions__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  span {
+    align-items: center;
+    display: flex;
+    gap: 4px;
+    padding: 8px;
+    border-radius: 12px;
+    background: var(--color-surface);
+    @include ui-tag-text;
+  }
+}
+
+.web-services-cta {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px 24px;
+  min-height: 118px;
+  padding: 60px;
+  border-radius: 20px;
+  background: linear-gradient(272deg, var(--color-fuji-blue) 8.78%, var(--color-accent) 79.99%);
+  color: var(--color-text);
+  text-decoration: none;
+
+  span,
+  p {
+    grid-column: 1;
+  }
+
+  span {
+    @include ui-card-title;
+    color: var(--color-text);
+  }
+
+  p {
+    @include ui-body-text;
+    color: var(--color-text);
+  }
+
+  svg {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+
+  &:hover {
+    svg {
+      transform: translateX(8px);
+    }
+  }
+
+  @include ui-media-down(xl) {
+    padding: 26px;
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    width: 100%;
+    gap: 12px 16px;
+
+    svg {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    padding: 22px;
+    gap: 10px 12px;
+
+    svg {
+      width: 36px;
+      height: 36px;
+    }
+  }
+}

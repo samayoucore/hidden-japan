@@ -1,0 +1,258 @@
+.about-experience {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg-secondary);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.about-experience__title {
+  @include ui-section-title;
+  margin-bottom: 60px;
+  text-align: center;
+
+  @include ui-media-down(lg) {
+    margin-bottom: 40px;
+  }
+
+  @include ui-media-down(sm) {
+    margin-bottom: 28px;
+  }
+}
+
+.about-experience__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.02fr) minmax(463px, 1fr);
+  gap: 16px;
+  width: 100%;
+  align-items: stretch;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-experience__intro {
+  display: flex;
+  flex-direction: column;
+  min-height: 463px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg);
+
+  h3 {
+    margin: 0 0 20px;
+    @include ui-card-title;
+    color: var(--color-accent);
+    font-size: 36px;
+  }
+
+  p {
+    margin: 0;
+    @include ui-body-text;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  @include ui-media-down(xl) {
+    min-height: 420px;
+
+    h3 {
+      font-size: 44px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  @include ui-media-down(md) {
+    min-height: auto;
+
+    h3 {
+      font-size: 34px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+}
+
+.about-experience__roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+
+  @include ui-media-down(sm) {
+    gap: 10px;
+  }
+}
+
+.about-experience-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: var(--color-surface);
+  @include ui-tag-text;
+  font-size: 16px;
+  white-space: nowrap;
+
+  @include ui-media-down(xl) {
+    min-height: 52px;
+    padding: 12px 18px;
+    font-size: 18px;
+  }
+
+  @include ui-media-down(sm) {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 12px;
+    font-size: 16px;
+    white-space: normal;
+  }
+}
+
+.about-experience-role__icon {
+  flex-shrink: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.about-experience__placeholder,
+.about-experience__photo,
+.about-experience__years {
+  min-height: 463px;
+  border-radius: 20px;
+  overflow: hidden;
+
+  @include ui-media-down(xl) {
+    min-height: 420px;
+  }
+
+  @include ui-media-down(lg) {
+    min-height: 320px;
+  }
+
+  @include ui-media-down(sm) {
+    min-height: 240px;
+  }
+}
+
+.about-experience__placeholder {
+  background: var(--color-text-soft);
+}
+
+.about-experience__photo {
+  display: block;
+  background: var(--color-surface);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.about-experience__years {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  padding: 0;
+
+  @include ui-media-down(md) {
+    padding: 0;
+  }
+}
+
+.about-experience__years-content {
+  position: relative;
+  z-index: 2;
+  padding: 32px 32px 0;
+
+  strong {
+    display: block;
+    margin-bottom: 20px;
+    @include ui-card-title;
+    font-size: 36px;
+    color: var(--color-accent);
+  }
+
+  p {
+    margin: 0;
+    margin-bottom: 26px;
+    @include ui-body-text;
+    font-size: 16px;
+  }
+
+  @include ui-media-down(xl) {
+    strong {
+      font-size: 44px;
+      letter-spacing: -1.76px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  @include ui-media-down(md) {
+    padding: 20px 20px 0;
+  }
+
+  @include ui-media-down(sm) {
+    strong {
+      font-size: 38px;
+      letter-spacing: -1.14px;
+    }
+
+    p {
+      font-size: 16px;
+      letter-spacing: 0;
+    }
+  }
+}
+
+.about-experience-scheme {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: auto;
+
+  img {
+    display: block;
+    width: 100%;
+  }
+
+  @include ui-media-down(lg) {
+    img {
+      width: 100%;
+      max-width: 463px;
+      margin-right: auto;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    img {
+      max-width: 360px;
+    }
+  }
+}

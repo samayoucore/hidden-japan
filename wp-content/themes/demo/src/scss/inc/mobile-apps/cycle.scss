@@ -1,0 +1,90 @@
+.services-cycle--mobile {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.services-cycle--mobile {
+  .services-cycle__title {
+    margin-bottom: 0;
+  }
+
+  .services-cycle__timeline {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    &::before {
+      top: 239px;
+      height: 60px;
+    }
+  }
+
+  .services-cycle-step {
+    grid-template-rows: 82px 130px 29px 44px 38px 145px;
+
+    &--top {
+      .services-cycle-step__content {
+        grid-row: 2;
+      }
+
+      .services-cycle-step__bar {
+        grid-row: 4;
+      }
+    }
+
+    &--bottom {
+      .services-cycle-step__bar {
+        grid-row: 4;
+      }
+
+      .services-cycle-step__content {
+        grid-row: 6;
+      }
+    }
+  }
+
+  .services-cycle-step__bar {
+    font-size: 22px;
+  }
+
+  @include ui-media-down(xl) {
+    .services-cycle__title {
+      margin-bottom: 40px;
+    }
+
+    .services-cycle__timeline {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @include ui-media-down(lg) {
+    .services-cycle__timeline {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @include ui-media-down(md) {
+    .services-cycle__title {
+      margin-bottom: 28px;
+    }
+
+    .services-cycle__timeline {
+      grid-template-columns: 1fr;
+      width: 100%;
+    }
+  }
+}

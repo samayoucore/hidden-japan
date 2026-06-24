@@ -1,0 +1,14 @@
+require("./inc/header");
+require("./inc/hero");
+require("./inc/home-interactions");
+require("./inc/modal");
+require("./inc/smooth-show");
+require("./inc/reviews-slider");
+require("./inc/articles-slider");
+require("./inc/form");
+require("./inc/services-faq");
+require("./inc/stack-marquee");
+require("./inc/case-detail");
+require("./inc/projects");
+require("./inc/articles");
+require("./inc/kurs");

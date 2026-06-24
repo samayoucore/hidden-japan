@@ -1,0 +1,8 @@
+.kurs-info.blog-slider {
+  padding-top: 100px;
+  background: var(--color-bg);
+
+  @include ui-media-down(lg) {
+    padding-top: 70px;
+  }
+}

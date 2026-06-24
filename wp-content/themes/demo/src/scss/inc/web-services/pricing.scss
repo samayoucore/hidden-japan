@@ -1,0 +1,96 @@
+.web-services-pricing {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.web-services-pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+}
+
+.web-services-price-card {
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg-secondary);
+
+  h3 {
+    @include ui-card-title;
+    margin-bottom: 8px;
+  }
+
+  span {
+    @include ui-tag-text;
+    display: block;
+    margin-bottom: 24px;
+    color: var(--color-text-muted);
+  }
+
+  strong {
+    display: block;
+    @include ui-type(32px, 700, 110%, null, var(--color-text));
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  p {
+    @include ui-body-text;
+    margin-bottom: 16px;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    padding-left: 34px;
+    @include ui-body-text;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 24px;
+      height: 24px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath opacity='0.4' d='M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.5 12L10.5 15L16.5 9' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    }
+  }
+
+  &--accent {
+    background: var(--color-surface);
+  }
+}

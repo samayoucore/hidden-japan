@@ -1,0 +1,116 @@
+.corporate-learning-solutions {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.corporate-learning-solutions__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 60px;
+
+  .corporate-learning-section__text {
+    margin: 0;
+    text-align: left;
+  }
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+    margin-bottom: 32px;
+  }
+}
+
+.corporate-learning-solutions__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background: var(--color-surface);
+    @include ui-tag-text;
+  }
+}
+
+.corporate-learning-cta {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px 24px;
+  min-height: 118px;
+  padding: 60px;
+  border-radius: 20px;
+  background: linear-gradient(272deg, var(--color-fuji-blue) 8.78%, var(--color-accent) 79.99%);
+  color: var(--color-text);
+  text-decoration: none;
+
+  span,
+  p {
+    grid-column: 1;
+  }
+
+  span {
+    @include ui-card-title(24px, -0.96px, var(--color-text));
+  }
+
+  p {
+    @include ui-body-text(16px, 140%, null, var(--color-text));
+    margin: 0;
+  }
+
+  svg {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+
+  &:hover svg {
+    transform: translateX(8px);
+  }
+
+  @include ui-media-down(xl) {
+    padding: 26px;
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    width: 100%;
+    gap: 12px 16px;
+
+    svg {
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    padding: 22px;
+
+    svg {
+      width: 36px;
+      height: 36px;
+    }
+  }
+}

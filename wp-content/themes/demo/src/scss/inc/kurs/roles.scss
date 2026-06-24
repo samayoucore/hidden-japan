@@ -1,0 +1,259 @@
+.kurs-roles {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .kurs-section__title {
+      margin-bottom: 16px;
+    }
+
+    .kurs-section__text {
+      margin: 0 auto 40px;
+    }
+
+    @include ui-media-down(md) {
+      align-items: flex-start;
+      width: 100%;
+
+      .kurs-section__text {
+        margin: 0 0 28px;
+      }
+    }
+  }
+}
+
+.kurs-roles__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+}
+
+.kurs-role-card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+
+  h3 {
+    margin: 0 0 12px;
+    @include ui-card-title;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 20px;
+    padding-left: 20px;
+    @include ui-body-text;
+
+    br {
+      @include ui-media-down(md) {
+        display: none;
+      }
+    }
+  }
+
+  @include ui-media-down(md) {
+    padding: 28px;
+  }
+
+  @include ui-media-down(sm) {
+    padding: 24px;
+  }
+}
+
+.kurs-role-card__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 20px;
+
+  > div > span {
+    display: inline-flex;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(92, 85, 104, 0.5);
+    backdrop-filter: blur(55.85714340209961px);
+    @include ui-tag-text;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+
+  @include ui-media-down(sm) {
+    gap: 16px;
+
+    > div > span {
+      font-size: 16px;
+      line-height: 120%;
+    }
+  }
+}
+
+.kurs-role-card__media {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  cursor: pointer;
+  margin-top: auto;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 362px;
+    object-fit: cover;
+    filter: brightness(0.74);
+    transition:
+      transform 0.35s ease,
+      filter 0.35s ease;
+  }
+
+  span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60px;
+    height: 60px;
+    border: 4px solid var(--color-text);
+    border-radius: 50%;
+    background: rgba(246, 233, 214, 0.16);
+    transform: translate(-50%, -50%);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 54%;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+      border-left: 18px solid var(--color-text);
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &:hover img {
+    filter: brightness(0.6);
+    transform: scale(1.02);
+  }
+
+  @include ui-media-down(sm) {
+    img {
+      height: auto;
+      aspect-ratio: 16 / 10;
+    }
+  }
+}
+
+.kurs-video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: rgba(11, 10, 6, 0.78);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @include ui-media-down(sm) {
+    padding: 16px;
+  }
+}
+
+.kurs-video-modal__close {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 34px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease;
+
+  &:hover {
+    background: var(--color-accent);
+    color: var(--color-text);
+  }
+
+  @include ui-media-down(sm) {
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    font-size: 30px;
+  }
+}
+
+.kurs-video-modal__inner {
+  width: 100%;
+  max-width: 1120px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--color-bg);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.36);
+
+  video {
+    display: block;
+    width: 100%;
+    max-height: 78vh;
+    background: var(--color-bg);
+  }
+}
+
+.kurs-video-modal__placeholder {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  max-height: 70vh;
+  padding: 40px;
+  background:
+    linear-gradient(rgba(11, 10, 6, 0.54), rgba(11, 10, 6, 0.54)), var(--color-bg);
+  background-position: center;
+  background-size: cover;
+  @include ui-type(24px, 700, 120%, -0.72px, var(--color-text));
+  text-align: center;
+}

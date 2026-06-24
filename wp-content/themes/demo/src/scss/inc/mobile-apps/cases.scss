@@ -1,0 +1,9 @@
+.mobile-apps-page {
+  .projects {
+    background: linear-gradient(0deg, var(--color-bg-secondary) 0%, var(--color-bg-secondary) 100%), var(--color-bg);
+  }
+
+  .mobile-apps-priorities + .projects {
+    margin-top: -1px;
+  }
+}

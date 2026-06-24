@@ -1,0 +1,74 @@
+// @include ui-page-title; - h1
+// @include ui-section-title; - h2
+// @include ui-card-title; - h3/card titles
+// @include ui-body-text; - body text (16px)
+// @include ui-tag-text; - small text (14px)
+// @include ui-button-text; - button text
+
+@mixin ui-type($font-size, $font-weight: 400, $line-height: 140%, $letter-spacing: null, $color: null) {
+  @if $color != null {
+    color: $color;
+  }
+
+  font-family: Manrope;
+  font-size: $font-size;
+  font-weight: $font-weight;
+  line-height: $line-height;
+
+  @if $letter-spacing != null {
+    letter-spacing: $letter-spacing;
+  }
+}
+
+@mixin ui-page-title {
+  @include ui-type(64px, 600, 100%, -2.56px, var(--color-text));
+
+  @include ui-media-down(xl) {
+    font-size: 48px;
+  }
+
+  @include ui-media-down(md) {
+    font-size: 40px;
+  }
+
+  @include ui-media-down(sm) {
+    font-size: 34px;
+  }
+}
+
+@mixin ui-section-title($margin-bottom: 60px, $text-align: center) {
+  @include ui-type(48px, 700, 110%, -1.44px, var(--color-text));
+  text-align: $text-align;
+  margin-bottom: $margin-bottom;
+
+  @include ui-media-down(lg) {
+    font-size: 34px;
+    margin-bottom: 40px;
+  }
+
+  @include ui-media-down(md) {
+    text-align: left;
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+
+  @include ui-media-down(sm) {
+    font-size: 26px;
+  }
+}
+
+@mixin ui-card-title($font-size: 24px, $letter-spacing: -0.96px, $color: var(--color-text)) {
+  @include ui-type($font-size, 700, 120%, $letter-spacing, $color);
+}
+
+@mixin ui-body-text($font-size: 16px, $line-height: 140%, $letter-spacing: null, $color: var(--color-text-muted)) {
+  @include ui-type($font-size, 400, $line-height, $letter-spacing, $color);
+}
+
+@mixin ui-tag-text($font-size: 14px, $font-weight: 500, $letter-spacing: -0.42px, $color: var(--color-text-muted)) {
+  @include ui-type($font-size, $font-weight, 110%, $letter-spacing, $color);
+}
+
+@mixin ui-button-text($font-size: 16px, $font-weight: 600, $letter-spacing: -0.32px, $color: var(--color-text)) {
+  @include ui-type($font-size, $font-weight, 100%, $letter-spacing, $color);
+}

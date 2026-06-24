@@ -1,0 +1,147 @@
+.kurs-hero {
+  position: relative;
+  padding-top: 152px;
+  background: var(--color-bg-secondary);
+  text-align: center;
+  overflow: hidden;
+  margin: 92px 12px 12px;
+  border-radius: 20px;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    z-index: 0;
+    transform: translateX(-50%);
+    border: 1px solid var(--color-text-soft);
+    opacity: 0.1;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  &::before {
+    top: -500px;
+    width: 1928px;
+    height: 1928px;
+  }
+
+  &::after {
+    top: -200px;
+    width: 1102px;
+    height: 1102px;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    align-items: center;
+  }
+
+  @include ui-media-down(xl) {
+    padding-top: 146px;
+  }
+
+  @include ui-media-down(md) {
+    padding-top: 100px;
+    text-align: left;
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    padding-top: 50px;
+    margin: 74px 0 0;
+    border-radius: 0;
+  }
+}
+
+.kurs-hero__title {
+  @include ui-page-title;
+  max-width: 920px;
+  margin: 0 auto 20px;
+  text-align: center;
+
+  @include ui-media-down(md) {
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+.kurs-hero__lead {
+  color: var(--color-accent);
+  text-align: center;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 140%;
+  margin-bottom: 40px;
+}
+
+@include ui-media-down(md) {
+  .kurs-hero__lead {
+    margin-left: 0;
+    text-align: left;
+    margin-bottom: 20px;
+  }
+}
+
+.kurs-hero__text {
+  @include ui-body-text(16px, 140%, null, var(--color-text-muted));
+  margin: 0 auto 24px;
+  text-align: center;
+
+  @include ui-media-down(lg) {
+    br {
+      display: none;
+    }
+  }
+
+  @include ui-media-down(md) {
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+.kurs-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  margin-bottom: 52px;
+  padding: 16px 28px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--color-accent);
+  @include ui-button-text;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.3s ease;
+
+  &:hover {
+    background:
+      linear-gradient(
+        0deg,
+        rgba(246, 233, 214, 0.07) 0%,
+        rgba(246, 233, 214, 0.07) 100%
+      ),
+      var(--color-accent);
+  }
+
+  @include ui-media-down(md) {
+    margin-bottom: 32px;
+  }
+}
+
+.kurs-hero__visual {
+  max-width: 1288px;
+  margin: 0 auto;
+}
+
+.kurs-hero__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,585 @@
+<section class="articles-catalog reveal" data-articles-catalog>
+  <div class="container">
+    <div class="articles-toolbar">
+      <label class="articles-search">
+        <input
+          type="text"
+          placeholder="Officia"
+          autocomplete="off"
+          data-articles-search
+        />
+        <span class="articles-search__icon">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+          >
+            <path
+              d="M7.4 12.2C10.0509 12.2 12.2 10.0509 12.2 7.4C12.2 4.74903 10.0509 2.6 7.4 2.6C4.74903 2.6 2.6 4.74903 2.6 7.4C2.6 10.0509 4.74903 12.2 7.4 12.2Z"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <path
+              d="M10.9 10.9L13.4 13.4"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <button
+          class="articles-search__clear"
+          type="button"
+          data-articles-search-clear
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+          >
+            <path
+              d="M3.2 3.2L10.8 10.8M10.8 3.2L3.2 10.8"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </label>
+
+      <div class="articles-switch" data-articles-switch>
+        <span
+          class="articles-switch__indicator"
+          data-articles-switch-indicator
+        ></span>
+        <button class="is-active" type="button" data-articles-view="articles">
+          Ex
+        </button>
+        <button type="button" data-articles-view="videos">Ea</button>
+      </div>
+    </div>
+
+    <div class="articles-catalog__panels">
+      <div class="articles-panel is-active" data-articles-panel="articles">
+        <div class="articles-grid" data-articles-list="articles">
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Commodo consequat duis</time>
+              <span class="article-card__title">
+                Aute irure dolor in reprehenderit in voluptate velit
+              </span>
+              <span class="article-card__text">
+                Esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Mollit anim id</time>
+              <span class="article-card__title">
+                Est laborum lorem ipsum dolor sit
+              </span>
+              <span class="article-card__text">
+                Amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Aliqua ut enim</time>
+              <span class="article-card__title">
+                Ad minim veniam quis nostrud exercitation ullamco
+              </span>
+              <span class="article-card__text">
+                Laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Voluptate velit esse</time>
+              <span class="article-card__title">
+                Cillum dolore eu fugiat nulla pariatur
+              </span>
+              <span class="article-card__text">
+                Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id
+              </span>
+            </span>
+          </a>
+
+          <a
+            href="article-detail.html"
+            class="article-card article-card--wide"
+            data-articles-item
+          >
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-wide-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Est laborum lorem</time>
+              <span class="article-card__title">
+                Ipsum dolor sit amet consectetur adipiscing elit sed
+              </span>
+              <span class="article-card__text">
+                Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Laboris nisi ut</time>
+              <span class="article-card__title">
+                Aliquip ex ea commodo consequat duis aute
+              </span>
+              <span class="article-card__text">
+                Irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Pariatur excepteur sint</time>
+              <span class="article-card__title">
+                Occaecat cupidatat non proident
+              </span>
+              <span class="article-card__text">
+                Sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Amet consectetur adipiscing</time>
+              <span class="article-card__title">
+                Elit sed do eiusmod tempor incididunt
+              </span>
+              <span class="article-card__text">
+                Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco
+              </span>
+            </span>
+          </a>
+
+          <a
+            href="article-detail.html"
+            class="article-card article-card--wide"
+            data-articles-item
+          >
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-wide-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Laboris nisi ut</time>
+              <span class="article-card__title">
+                Aliquip ex ea commodo consequat
+              </span>
+              <span class="article-card__text">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Fugiat nulla pariatur</time>
+              <span class="article-card__title">
+                Excepteur sint occaecat cupidatat non
+              </span>
+              <span class="article-card__text">
+                Proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Dolor sit amet</time>
+              <span class="article-card__title">
+                Consectetur adipiscing elit sed do eiusmod tempor
+              </span>
+              <span class="article-card__text">
+                Incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Ullamco laboris nisi</time>
+              <span class="article-card__title">
+                Ut aliquip ex ea
+              </span>
+              <span class="article-card__text">
+                Commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Nulla pariatur excepteur</time>
+              <span class="article-card__title">
+                Sint occaecat cupidatat non proident sunt
+              </span>
+              <span class="article-card__text">
+                In culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Adipiscing elit sed</time>
+              <span class="article-card__title">
+                Do eiusmod tempor incididunt
+              </span>
+              <span class="article-card__text">
+                Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation
+              </span>
+            </span>
+          </a>
+
+          <a
+            href="article-detail.html"
+            class="article-card article-card--wide"
+            data-articles-item
+          >
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-wide-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Ullamco laboris nisi</time>
+              <span class="article-card__title">
+                Ut aliquip ex ea commodo
+              </span>
+              <span class="article-card__text">
+                Consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+              </span>
+            </span>
+          </a>
+
+          <a href="article-detail.html" class="article-card" data-articles-item>
+            <img
+              class="article-card__image"
+              src="assets/images/articles/article-placeholder.png"
+              alt=""
+            />
+            <span class="article-card__body">
+              <time class="article-card__date">Fugiat nulla pariatur</time>
+              <span class="article-card__title">
+                Excepteur sint occaecat cupidatat non
+              </span>
+              <span class="article-card__text">
+                Proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum
+              </span>
+            </span>
+          </a>
+        </div>
+
+        <p class="articles-empty" data-articles-empty="articles">
+          Dolor sit amet consectetur adipiscing elit
+        </p>
+
+        <nav
+          class="articles-pagination"
+          data-articles-pagination="articles"
+        ></nav>
+      </div>
+
+      <div class="articles-panel" data-articles-panel="videos">
+        <div class="articles-video-grid" data-articles-list="videos">
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-new-prev-1.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:12:40</span>
+              <span class="articles-video-card__title">
+                Sed do eiusmod tempor incididunt
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-new-prev-2.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:09:18</span>
+              <span class="articles-video-card__title">
+                Ut labore et dolore
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-new-prev-3.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:15:06</span>
+              <span class="articles-video-card__title">
+                Magna aliqua ut enim ad
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-img-1.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:07:52</span>
+              <span class="articles-video-card__title">
+                Minim veniam quis nostrud exercitation ullamco
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-img-2.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:10:24</span>
+              <span class="articles-video-card__title">
+                Laboris nisi ut aliquip ex ea commodo consequat duis
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-img-3.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:11:35</span>
+              <span class="articles-video-card__title">
+                Aute irure dolor in reprehenderit
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-img-4.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:13:11</span>
+              <span class="articles-video-card__title">
+                In voluptate velit esse cillum
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-img-5.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:08:46</span>
+              <span class="articles-video-card__title">
+                Dolore eu fugiat nulla
+              </span>
+            </span>
+          </button>
+
+          <button
+            class="articles-video-card"
+            type="button"
+            data-articles-item
+            data-case-video-id="c05eb8987fee183eafade452aafead69"
+          >
+            <img
+              class="articles-video-card__image"
+              src="assets/images/case-images/case-new-prev-1.png"
+              alt=""
+            />
+            <span class="articles-video-card__filter"></span>
+            <span class="articles-video-card__play">
+              <img src="assets/images/articles-inner/video-btn-bg.png" alt="" />
+            </span>
+            <span class="articles-video-card__body">
+              <span class="articles-video-card__duration">00:14:03</span>
+              <span class="articles-video-card__title">
+                Pariatur excepteur sint occaecat cupidatat
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <p class="articles-empty" data-articles-empty="videos">
+          Non proident sunt in culpa qui
+        </p>
+
+        <nav
+          class="articles-pagination"
+          data-articles-pagination="videos"
+        ></nav>
+      </div>
+    </div>
+  </div>
+</section>

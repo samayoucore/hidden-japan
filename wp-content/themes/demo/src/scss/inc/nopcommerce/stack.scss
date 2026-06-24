@@ -1,0 +1,64 @@
+.services-stack--nopcommerce {
+  margin-top: -1px;
+  padding-top: 101px;
+  background: var(--color-bg-secondary);
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .services-stack__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .services-stack-card {
+    min-height: 150px;
+    padding: 32px;
+    border-radius: 20px;
+    justify-content: flex-start;
+    gap: 28px;
+  }
+
+  .services-stack-card__title {
+    max-width: 680px;
+    margin: 0;
+    @include ui-card-title(18px, -0.36px, var(--color-text));
+  }
+
+  .services-stack-card__text {
+    margin: 0;
+    @include ui-body-text(16px, 140%, -0.32px, var(--color-text-muted));
+  }
+
+  .services-stack-card__tags {
+    gap: 8px;
+  }
+
+  .services-stack-card__tags span {
+    padding: 8px 12px;
+    background: var(--color-surface);
+  }
+
+  @include ui-media-down(xl) {
+    padding-top: 81px;
+  }
+
+  @include ui-media-down(lg) {
+    padding-top: 61px;
+  }
+
+  @include ui-media-down(md) {
+    .services-stack__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    .services-stack-card {
+      min-height: auto;
+      padding: 24px;
+    }
+  }
+}

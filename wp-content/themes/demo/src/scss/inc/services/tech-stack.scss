@@ -1,0 +1,79 @@
+.services-stack {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: linear-gradient(0deg, var(--color-bg-secondary) 0%, var(--color-bg-secondary) 100%), var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+}
+
+.services-stack__title {
+  @include ui-section-title(40px);
+
+  @include ui-media-down(lg) {
+    font-size: 34px;
+    margin-bottom: 40px;
+  }
+
+  @include ui-media-down(md) {
+    text-align: start;
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+}
+
+.services-stack__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.services-stack-card {
+  border-radius: 18px;
+  background: var(--color-bg);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.services-stack-card__title {
+  @include ui-card-title;
+  margin-bottom: 120px;
+
+  @include ui-media-down(lg) {
+    margin-bottom: 32px;
+  }
+}
+
+.services-stack-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px;
+    border-radius: 12px;
+    background: var(--color-surface);
+    @include ui-type(14px, 500, 100%, -0.28px, var(--color-text));
+  }
+}

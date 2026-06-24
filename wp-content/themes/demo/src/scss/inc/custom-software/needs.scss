@@ -1,0 +1,42 @@
+.custom-software-needs {
+  padding-top: 60px;
+}
+
+.custom-software-needs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  .custom-software-card:nth-child(even) {
+    background: var(--color-surface);
+  }
+
+  @include ui-media-down(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    .custom-software-card:nth-child(3) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+
+    .custom-software-card:nth-child(3) {
+      grid-column: auto;
+    }
+  }
+}
+
+.custom-software-icon {
+  display: flex;
+  width: 60px;
+  height: 60px;
+  padding: 12px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background: rgba(92, 85, 104, 0.5);
+  backdrop-filter: blur(55.85714340209961px);
+}

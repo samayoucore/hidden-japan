@@ -1,0 +1,149 @@
+.articles-page {
+  position: relative;
+  background: var(--color-bg);
+
+  &__decor {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      border: 1px solid rgba(246, 233, 214, 0.24);
+      border-radius: 50%;
+      transform: translateX(-50%);
+    }
+
+    &::before {
+      top: 110px;
+      width: 3000px;
+      height: 3000px;
+    }
+
+    &::after {
+      top: 530px;
+      width: 2000px;
+      height: 2000px;
+    }
+  }
+}
+
+.articles-hero {
+  position: relative;
+  z-index: 2;
+  padding: 164px 0 120px;
+  text-align: center;
+
+  .container {
+    align-items: center;
+  }
+
+  @include ui-media-down(xl) {
+    padding-top: 146px;
+    padding-bottom: 100px;
+  }
+
+  @include ui-media-down(md) {
+    padding: 116px 0 56px;
+    text-align: left;
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.articles-breadcrumbs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+  margin-bottom: 40px;
+  overflow: hidden;
+  white-space: nowrap;
+  @include ui-type(14px, 400, 100%, 0, var(--color-text-muted));
+
+  > * {
+    flex: 0 0 auto;
+  }
+
+  a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+
+  > :last-child {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--color-accent);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  @include ui-media-down(md) {
+    justify-content: flex-start;
+    margin-bottom: 24px;
+  }
+}
+
+.articles-hero__title {
+  @include ui-page-title;
+  margin-bottom: 40px;
+  text-align: center;
+
+  @include ui-media-down(xl) {
+    font-size: 48px;
+  }
+
+  @include ui-media-down(md) {
+    margin-bottom: 28px;
+    font-size: 40px;
+    text-align: left;
+  }
+
+  @include ui-media-down(sm) {
+    font-size: 34px;
+  }
+}
+
+.articles-hero__lead {
+  margin-bottom: 8px;
+  @include ui-card-title;
+  font-size: 20px;
+  text-align: center;
+
+  @include ui-media-down(md) {
+    font-size: 18px;
+    text-align: left;
+  }
+}
+
+.articles-hero__text {
+  margin: 0 auto;
+  @include ui-body-text;
+  text-align: center;
+
+  @include ui-media-down(lg) {
+   br {
+    display: none;
+   }
+  }
+
+  @include ui-media-down(md) {
+    max-width: 100%;
+    margin-left: 0;
+    text-align: left;
+  }
+}

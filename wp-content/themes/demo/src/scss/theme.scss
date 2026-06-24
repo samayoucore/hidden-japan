@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+$ui-breakpoints: (
+  xxs: 0,
+  xs: 451px,
+  sm: 577px,
+  md: 769px,
+  lg: 993px,
+  xl: 1201px,
+  xxl: 1601px
+);
+
+:root {
+  @each $point, $value in $ui-breakpoints {
+    --ui-breakpoint-#{$point}: #{$value};
+  }
+
+  --color-bg: #0B0A06;
+  --color-bg-secondary: #1B1813;
+  --color-surface: #2E2F40;
+  --color-surface-muted: #3D2D28;
+  --color-border: rgba(246, 233, 214, 0.16);
+
+  --color-text: #F6E9D6;
+  --color-text-muted: #CBBBA7;
+  --color-text-soft: #9C9188;
+
+  --color-accent: #F9BD66;
+  --color-accent-hover: #F1A36E;
+  --color-accent-coral: #E48C72;
+  --color-accent-rose: #B57370;
+
+  --color-fuji-violet: #5C5568;
+  --color-fuji-blue: #2E2F40;
+}
+
+@import "inc/_mixins";
+@import "inc/typography";
+@import "inc/_reboot";
+
+@import "inc/base";
+@import "inc/header";
+@import "inc/footer";
+@import "inc/modal";
+@import "inc/404.scss";
+
+@import "inc/index/hero.scss";
+@import "inc/index/intro-manifest.scss";
+@import "inc/index/import-substitution.scss";
+@import "inc/index/cases-block.scss";
+@import "inc/index/advantages.scss";
+@import "inc/index/cooperation.scss";
+@import "inc/index/ready-services.scss";
+@import "inc/index/facts.scss";
+@import "inc/index/why-us.scss";
+@import "inc/index/reviews.scss";
+@import "inc/index/articles.scss";
+@import "inc/index/form.scss";
+
+@import "inc/contacts/hero.scss";
+@import "inc/contacts/main.scss";
+
+@import "inc/services/hero.scss";
+@import "inc/services/dev-services.scss";
+@import "inc/services/tech-stack.scss";
+@import "inc/services/cycle.scss";
+@import "inc/services/faq.scss";
+
+@import "inc/web-services/hero.scss";
+@import "inc/web-services/common.scss";
+@import "inc/web-services/needs.scss";
+@import "inc/web-services/types.scss";
+@import "inc/web-services/solutions.scss";
+@import "inc/web-services/cycle.scss";
+@import "inc/web-services/quality.scss";
+@import "inc/web-services/pricing.scss";
+@import "inc/web-services/stack.scss";
+@import "inc/web-services/team.scss";
+@import "inc/web-services/cases.scss";
+
+@import "inc/mobile-apps/hero.scss";
+@import "inc/mobile-apps/common.scss";
+@import "inc/mobile-apps/business.scss";
+@import "inc/mobile-apps/services.scss";
+@import "inc/mobile-apps/priorities.scss";
+@import "inc/mobile-apps/cycle.scss";
+@import "inc/mobile-apps/pricing.scss";
+@import "inc/mobile-apps/stack.scss";
+@import "inc/mobile-apps/team.scss";
+@import "inc/mobile-apps/cases.scss";
+
+@import "inc/custom-software/hero.scss";
+@import "inc/custom-software/common.scss";
+@import "inc/custom-software/needs.scss";
+@import "inc/custom-software/services.scss";
+@import "inc/custom-software/solutions.scss";
+@import "inc/custom-software/cycle.scss";
+@import "inc/custom-software/pricing.scss";
+@import "inc/custom-software/stack.scss";
+@import "inc/custom-software/team.scss";
+@import "inc/custom-software/cases.scss";
+
+@import "inc/corporate-learning/common.scss";
+@import "inc/corporate-learning/hero.scss";
+@import "inc/corporate-learning/needs.scss";
+@import "inc/corporate-learning/solutions.scss";
+@import "inc/corporate-learning/cycle.scss";
+@import "inc/corporate-learning/pricing.scss";
+@import "inc/corporate-learning/stack.scss";
+@import "inc/corporate-learning/team.scss";
+@import "inc/corporate-learning/cases.scss";
+
+@import "inc/nopcommerce/hero.scss";
+@import "inc/nopcommerce/benefits.scss";
+@import "inc/nopcommerce/stack.scss";
+
+@import "inc/projects/hero.scss";
+@import "inc/projects/catalog.scss";
+@import "inc/projects/form.scss";
+
+@import "inc/articles/hero.scss";
+@import "inc/articles/catalog.scss";
+
+@import "inc/case-detail/hero.scss";
+@import "inc/case-detail/content.scss";
+@import "inc/case-detail/video.scss";
+
+@import "inc/kurs/page.scss";
+@import "inc/kurs/icons.scss";
+@import "inc/kurs/hero.scss";
+@import "inc/kurs/benefits.scss";
+@import "inc/kurs/capabilities.scss";
+@import "inc/kurs/start.scss";
+@import "inc/kurs/roles.scss";
+@import "inc/kurs/custom.scss";
+@import "inc/kurs/pricing.scss";
+@import "inc/kurs/info.scss";
+
+@import "inc/modernization/system-update.scss";
+@import "inc/modernization/options.scss";
+
+@import "inc/about/page.scss";
+@import "inc/about/hero.scss";
+@import "inc/about/experience.scss";
+@import "inc/about/trust.scss";
+@import "inc/about/clients.scss";
+
+@import "inc/motion";

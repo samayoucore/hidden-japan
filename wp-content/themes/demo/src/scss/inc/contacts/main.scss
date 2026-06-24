@@ -1,0 +1,167 @@
+.contacts-main {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 120px;
+
+  @include ui-media-down(xl) {
+    padding-bottom: 88px;
+  }
+
+  @include ui-media-down(md) {
+    padding-bottom: 64px;
+  }
+}
+
+.contacts-main__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+
+  @include ui-media-down(xl) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contacts-map {
+  min-height: 792px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--color-bg-secondary);
+
+  iframe {
+    width: 100%;
+    height: 100%;
+  }
+
+  @include ui-media-down(xl) {
+    min-height: 540px;
+  }
+
+  @include ui-media-down(md) {
+    min-height: 420px;
+  }
+
+  @include ui-media-down(sm) {
+    min-height: 340px;
+  }
+}
+
+.contacts-feedback {
+  min-height: 794px;
+  padding: 60px;
+  border-radius: 18px;
+  background: var(--color-bg-secondary);
+  display: flex;
+  align-items: center;
+
+  &__state {
+    width: 100%;
+  }
+
+  .modal-title {
+    margin-bottom: 12px;
+  }
+
+  .modal-subtitle {
+    margin-bottom: 40px;
+  }
+
+  .form-left {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .file-upload-section {
+    align-items: stretch;
+  }
+
+  .checkbox-group {
+    margin-bottom: 60px;
+  }
+
+  .success-wrapper {
+    padding: 0;
+  }
+
+  @include ui-media-down(xxl) {
+    padding: 48px;
+  }
+
+  @include ui-media-down(xl) {
+    min-height: 0;
+  }
+
+  @include ui-media-down(md) {
+    padding: 40px 24px;
+
+    .modal-title,
+    .modal-subtitle {
+      text-align: left;
+    }
+
+    .modal-subtitle br {
+      display: none;
+    }
+
+    .checkbox-group {
+      margin-bottom: 36px;
+    }
+  }
+
+  @include ui-media-down(sm) {
+    padding: 32px 18px;
+
+    .file-upload-section {
+      gap: 14px;
+    }
+  }
+}
+
+.ur-info {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg-secondary);
+  gap: 20px;
+  min-height: 239px;
+
+  &__header {
+    @include ui-card-title;
+
+    @include ui-media-down(md) {
+      font-size: 22px;
+    }
+  }
+
+  &__content {
+    @include ui-body-text;
+    margin-top: auto;
+
+    strong {
+      @include ui-card-title;
+      font-size: 20px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 12px;
+
+      @include ui-media-down(xs) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  &__content--numbers {
+    margin-top: 12px;
+    display: flex;
+    gap: 32px;
+
+    @include ui-media-down(xs) {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+}

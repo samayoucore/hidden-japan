@@ -1,0 +1,138 @@
+.modernization-options {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.modernization-options__title {
+  @include ui-section-title;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.modernization-options__text {
+  margin: 0 auto 60px;
+  @include ui-body-text;
+  text-align: center;
+
+  @include ui-media-down(lg) {
+    br {
+      display: none;
+    }
+  }
+}
+
+.modernization-options__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.modernization-options-card {
+  position: relative;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--color-bg-secondary);
+  justify-content: flex-start;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+
+  &:nth-child(4n + 2),
+  &:nth-child(4n + 3) {
+    background: var(--color-surface);
+  }
+
+  h3 {
+    margin: 0 0 20px;
+    @include ui-card-title;
+  }
+
+  p {
+    margin: 0;
+    margin-top: auto;
+    @include ui-body-text;
+  }
+}
+
+.option-card__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 31px;
+}
+
+.modernization-options-card__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  border-radius: 12px;
+  background: rgba(92, 85, 104, 0.5);
+  backdrop-filter: blur(55.85714340209961px);
+}
+
+.modernization-options-card__number {
+  color: rgba(249, 189, 102, 0.2);
+  font-family: Manrope;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: -1.28px;
+}
+
+@include ui-media-down(lg) {
+  .modernization-options__text {
+    margin-bottom: 40px;
+  }
+}
+
+@include ui-media-down(md) {
+  .modernization-options__title,
+  .modernization-options__text {
+    text-align: left;
+  }
+
+  .modernization-options__title {
+    font-size: 32px;
+  }
+
+  .modernization-options__text {
+    margin: 0 0 28px;
+  }
+
+  .modernization-options__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modernization-options-card {
+    &:nth-child(odd) {
+      background: var(--color-bg-secondary);
+    }
+
+    &:nth-child(even) {
+      background: var(--color-surface);
+    }
+  }
+}
+
+@include ui-media-down(sm) {
+  .modernization-options__title {
+    font-size: 26px;
+  }
+}

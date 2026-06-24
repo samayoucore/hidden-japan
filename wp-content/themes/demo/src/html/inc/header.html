@@ -1,0 +1,72 @@
+<header class="header" id="header">
+  <div class="container">
+    <a href="/" class="header__logo" aria-label="Hidden Japan, на главную">
+      <span>Hidden Japan</span>
+    </a>
+
+    <nav class="header__nav nav" aria-label="Основная навигация">
+      <div class="nav__list-wrapper">
+        <div class="nav__indicator" id="nav-indicator"></div>
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="projects.html" class="nav__link">Маршруты</a>
+          </li>
+          <li class="nav__item">
+            <a href="services.html" class="nav__link">Услуги</a>
+          </li>
+          <li class="nav__item">
+            <a href="/#how-it-works" class="nav__link">Как это работает</a>
+          </li>
+          <li class="nav__item">
+            <a href="about.html" class="nav__link">О проекте</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <button
+        class="header__route-button"
+        type="button"
+        data-modal-open="consultation"
+      >
+        Подобрать маршрут
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" aria-label="Мобильная навигация">
+  <a href="projects.html" class="mobile-nav__link">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 6.5 9 4l6 2.5L20 4v13.5L15 20l-6-2.5L4 20V6.5Z" />
+      <path d="M9 4v13.5M15 6.5V20" />
+    </svg>
+    <span>Маршруты</span>
+  </a>
+
+  <a href="services.html" class="mobile-nav__link">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 3.5 14.1 8l4.9.6-3.6 3.5.9 4.9-4.3-2.4L7.7 17l.9-4.9L5 8.6 9.9 8 12 3.5Z" />
+      <path d="M5 20h14" />
+    </svg>
+    <span>Услуги</span>
+  </a>
+
+  <a href="/#how-it-works" class="mobile-nav__link">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="6" cy="7" r="2" />
+      <circle cx="18" cy="17" r="2" />
+      <path d="M8 7h5a3 3 0 0 1 3 3v4M16 17H9a3 3 0 0 1-3-3v-4" />
+    </svg>
+    <span>Как это</span>
+  </a>
+
+  <a href="about.html" class="mobile-nav__link">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 10.5V17M12 7.2v.2" />
+    </svg>
+    <span>О проекте</span>
+  </a>
+</nav>

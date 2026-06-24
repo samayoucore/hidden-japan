@@ -1,0 +1,55 @@
+.corporate-learning-needs {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.corporate-learning-section__title {
+  @include ui-media-down(lg) {
+    br {
+      display: none;
+    }
+  }
+}
+
+.corporate-learning-needs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  .corporate-learning-card:nth-child(even) {
+    background: var(--color-surface);
+  }
+
+  @include ui-media-down(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    .corporate-learning-card:nth-child(3) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+
+    .corporate-learning-card:nth-child(3) {
+      grid-column: auto;
+    }
+  }
+}

@@ -1,0 +1,157 @@
+.custom-software-pricing {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg-secondary);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.custom-software-pricing__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 522px;
+  gap: 16px;
+  min-width: 0;
+  width: 100%;
+
+  @include ui-media-down(lg) {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+}
+
+.custom-software-pricing__info,
+.custom-software-pricing__request {
+  min-width: 0;
+  width: 100%;
+  padding: 32px;
+  border-radius: 20px;
+
+  h3 {
+    @include ui-card-title;
+    margin: 0 0 32px;
+
+    @include ui-media-down(lg) {
+      br {
+        display: none;
+      }
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    min-width: 0;
+    @include ui-body-text;
+  }
+
+  @include ui-media-down(md) {
+    padding: 26px;
+  }
+
+  @include ui-media-down(sm) {
+    padding: 20px;
+
+    h3,
+    li {
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+.custom-software-pricing__info {
+  background: var(--color-bg);
+
+  h3 {
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  li {
+    padding-left: 34px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -2px;
+      width: 24px;
+      height: 24px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath opacity='0.4' d='M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7.5 12L10.5 15L16.5 9' stroke='%23565757' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    }
+  }
+}
+
+.custom-software-pricing__request {
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--color-fuji-blue) 41.28%, var(--color-accent) 120.65%);
+  color: var(--color-text);
+
+  h3,
+  li {
+    color: var(--color-text);
+  }
+
+  ul {
+    padding-left: 20px;
+    list-style: disc;
+  }
+
+  li {
+    padding-left: 0;
+  }
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 52px;
+    margin-top: 32px;
+    border: 1px solid rgba(246, 233, 214, 0.65);
+    border-radius: 14px;
+    background: transparent;
+    @include ui-button-text(16px, 600, -0.32px, var(--color-text));
+    cursor: pointer;
+    transition:
+      background 0.3s ease,
+      color 0.3s ease;
+
+    &:hover {
+      background: var(--color-bg);
+      color: var(--color-accent);
+    }
+  }
+}
+
+.custom-software-pricing__request-icon {
+  display: flex;
+  margin-bottom: 32px;
+
+  svg {
+    display: block;
+  }
+}

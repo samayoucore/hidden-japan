@@ -1,0 +1,471 @@
+.kurs-start {
+  position: relative;
+  z-index: 2;
+  height: var(--kurs-start-height, auto);
+  min-height: 0;
+  background: var(--color-bg-secondary);
+  --kurs-start-sticky-offset: 84px;
+  padding: 100px 0;
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(lg) {
+    padding: 130px 0;
+  }
+
+  @include ui-media-down(md) {
+    padding: 60px 0;
+    --kurs-start-sticky-offset: 0px;
+    height: auto;
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+}
+
+.kurs-start__sticky {
+  position: sticky;
+  top: var(--kurs-start-sticky-offset);
+  display: flex;
+  align-items: center;
+  min-height: 637px;
+  height: calc(100vh - var(--kurs-start-sticky-offset));
+
+  @include ui-media-down(md) {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+
+    .container {
+      height: auto;
+      min-height: 0;
+    }
+  }
+}
+
+.kurs-start {
+  .kurs-section__title {
+    margin-bottom: 60px;
+  }
+}
+
+.kurs-start__viewport {
+  width: 100%;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.kurs-start__track {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  transform: translate3d(var(--kurs-start-x, 0px), 0, 0);
+  will-change: transform;
+
+  @include ui-media-down(md) {
+    flex-direction: column;
+    transform: none;
+  }
+}
+
+.kurs-start-card {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-width: 0;
+  padding: 8px;
+  border-radius: 18px;
+  backdrop-filter: blur(93.72297668457031px);
+  background: var(--color-bg);
+  opacity: 0.42;
+  transition:
+    opacity 0.35s ease,
+    box-shadow 0.35s ease;
+
+  &.is-active,
+  &.is-passed {
+    opacity: 1;
+  }
+
+  &.is-active {
+    box-shadow: 0 22px 55px rgba(249, 189, 102, 0.16);
+  }
+
+  h3 {
+    margin: 0 0 16px;
+    @include ui-card-title;
+  }
+
+  p {
+    flex: 1;
+    margin: 0;
+    @include ui-body-text;
+  }
+
+  button {
+    align-self: flex-start;
+    min-height: 52px;
+    margin-top: 24px;
+    padding: 18px 32px;
+    @include ui-button-text;
+    color: var(--color-text);
+  }
+
+  @include ui-media-down(md) {
+    width: 100%;
+    opacity: 1;
+  }
+}
+
+@include ui-media-down(md) {
+  .kurs-start__sticky {
+    padding-top: 24px;
+    padding-bottom: 22px;
+  }
+
+  .kurs-start {
+    .kurs-section__title {
+      margin-bottom: 22px;
+      font-size: 36px;
+      line-height: 104%;
+    }
+  }
+
+  .kurs-start-card__screen {
+    img {
+      height: 120px;
+    }
+  }
+
+  .kurs-start-card__body {
+    padding: 18px;
+  }
+
+  .kurs-start-card {
+    h3 {
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 130%;
+    }
+
+    button {
+      min-height: 40px;
+      margin-top: 18px;
+      padding: 12px 24px;
+    }
+  }
+
+  .kurs-start-card__icons {
+    gap: 13px;
+    padding-top: 16px;
+  }
+
+  .kurs-start__progress {
+    margin-top: 18px;
+  }
+}
+
+.kurs-start-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px 8px 0;
+}
+
+.kurs-start-card__step {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 8px;
+  min-height: 36px;
+  padding: 5px 5px 5px 14px;
+  border-radius: 999px;
+  background: var(--color-surface);
+  @include ui-tag-text;
+  color: var(--color-accent);
+  white-space: nowrap;
+
+  strong {
+    @include ui-tag-text;
+    color: var(--color-accent);
+    background: var(--color-surface);
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+  }
+}
+
+.kurs-start-card__dots {
+  display: inline-flex;
+  gap: 8px;
+
+  i {
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+  }
+
+  i:nth-child(1) {
+    background: var(--color-accent);
+  }
+
+  i:nth-child(2) {
+    background: var(--color-accent-hover);
+  }
+
+  i:nth-child(3) {
+    background: var(--color-surface);
+  }
+}
+
+.kurs-start-card__screen {
+  overflow: hidden;
+  border-radius: 15px;
+  background: var(--color-surface);
+
+  img {
+    display: block;
+    width: 100%;
+
+    @include ui-media-down(md) {
+      height: auto;
+      aspect-ratio: 16 / 9;
+    }
+  }
+}
+
+.kurs-start-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  margin-top: 8px;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(246, 233, 214, 0.29);
+  background: var(--color-surface);
+  backdrop-filter: blur(30px);
+
+  button {
+    @include ui-media-down(xl) {
+      width: 100%;
+    }
+  }
+}
+
+.kurs-start-card__icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: auto;
+  padding-top: 26px;
+
+  @include ui-media-down(xl) {
+    gap: 15px;
+  }
+}
+
+.kurs-start__progress {
+  position: relative;
+  width: 100%;
+  height: 24px;
+  margin-top: 32px;
+
+  &::before,
+  span {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 4px;
+    border-radius: 999px;
+    transform: translateY(-50%);
+  }
+
+  &::before {
+    right: 0;
+    background: var(--color-surface);
+  }
+
+  span {
+    z-index: 1;
+    width: calc(var(--kurs-start-progress, 0.1667) * 100%);
+    background: var(--color-accent);
+    transition: none;
+  }
+
+  i {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--color-surface);
+    border-radius: 50%;
+    background: var(--color-bg);
+    transform: translate(-50%, -50%);
+    transition: border-color 0.25s ease;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--color-surface);
+      transform: translate(-50%, -50%);
+      transition: background 0.25s ease;
+    }
+  }
+
+  i:nth-of-type(1) {
+    left: 16.666%;
+  }
+
+  i:nth-of-type(2) {
+    left: 50%;
+  }
+
+  i:nth-of-type(3) {
+    left: 83.333%;
+  }
+
+  &[data-step="0"] i:nth-of-type(1),
+  &[data-step="1"] i:nth-of-type(-n + 2),
+  &[data-step="2"] i {
+    border-color: var(--color-accent);
+
+    &::before {
+      background: var(--color-accent);
+    }
+  }
+
+  @include ui-media-down(md) {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 991px) {
+  .kurs-start {
+    height: auto;
+    --kurs-start-sticky-offset: 0px;
+    padding: 70px 0;
+
+    .kurs-section__title {
+      margin-bottom: 32px;
+      font-size: 42px;
+      line-height: 104%;
+    }
+
+    .container {
+      align-items: flex-start;
+    }
+  }
+
+  .kurs-start__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+
+    .container {
+      height: auto;
+      min-height: 0;
+    }
+  }
+
+  .kurs-start__viewport {
+    width: 100%;
+    overflow: visible;
+  }
+
+  .kurs-start__track {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .kurs-start-card {
+    width: 100%;
+    opacity: 1;
+
+    h3 {
+      margin-bottom: 12px;
+      font-size: 22px;
+      line-height: 110%;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 135%;
+    }
+
+    button {
+      min-height: 44px;
+      margin-top: 20px;
+      padding: 14px 24px;
+    }
+  }
+
+  .kurs-start-card__body {
+    padding: 20px;
+  }
+
+  .kurs-start-card__screen {
+    img {
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: top center;
+    }
+  }
+
+  .kurs-start-card__icons {
+    gap: 14px;
+    padding-top: 18px;
+  }
+
+  .kurs-start-card:nth-child(3) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 8px;
+  }
+
+  .kurs-start-card:nth-child(3) .kurs-start-card__head {
+    grid-column: 1 / -1;
+  }
+
+  .kurs-start-card:nth-child(3) .kurs-start-card__screen {
+    height: 100%;
+  }
+
+  .kurs-start-card:nth-child(3) .kurs-start-card__screen img {
+    height: 100%;
+    min-height: 220px;
+  }
+
+  .kurs-start-card:nth-child(3) .kurs-start-card__body {
+    margin-top: 0;
+  }
+
+  .kurs-start__progress {
+    display: none;
+  }
+}

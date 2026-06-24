@@ -1,0 +1,60 @@
+.web-services-types {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: var(--color-bg-secondary);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+}
+
+.web-services-types__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+
+  @include ui-media-down(xl) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include ui-media-down(md) {
+    grid-template-columns: 1fr;
+  }
+
+  h3 {
+    @include ui-card-title;
+    margin-bottom: 79px;
+  }
+}
+
+.web-services-card__tags {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @include ui-media-down(md) {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  span {
+    display: inline-flex;
+    width: fit-content;
+    padding: 12px 16px;
+    border-radius: 32px;
+    background: rgba(249, 189, 102, 0.05);
+    @include ui-tag-text;
+  }
+}

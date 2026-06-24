@@ -1,0 +1,68 @@
+.services-stack--web {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0;
+  background: linear-gradient(0deg, var(--color-bg-secondary) 0%, var(--color-bg-secondary) 100%), var(--color-bg);
+
+  @include ui-media-down(xl) {
+    padding: 80px 0;
+  }
+
+  @include ui-media-down(md) {
+    .container {
+      align-items: start;
+    }
+  }
+
+  @include ui-media-down(lg) {
+    padding: 60px 0;
+  }
+
+  .services-stack__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .services-stack-card {
+    min-height: 110px;
+    padding: 32px;
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+  }
+
+  .services-stack-card__title {
+    margin: 0;
+  }
+
+  .services-stack-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    justify-self: start;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .services-stack-card__tags span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  @include ui-media-down(lg) {
+    .services-stack__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @include ui-media-down(md) {
+    .services-stack-card {
+      grid-template-columns: 1fr;
+      align-items: flex-start;
+    }
+  }
+}
