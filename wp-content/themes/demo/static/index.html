@@ -10,7 +10,7 @@
 
     <meta name="description" content="">
 
-    <link rel="stylesheet" href="assets/theme.min.css">
+    <link rel="stylesheet" href="/assets/theme.min.css">
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%230B0A06'/%3E%3Cpath%20d='M16%2040V18h6v8h20v-8h6v22h-6v-9H22v9h-6Z'%20fill='%23F9BD66'/%3E%3C/svg%3E">
 
@@ -32,11 +32,11 @@
 
             <ul class="nav__list">
               <li class="nav__item">
-                <a href="projects.html" class="nav__link">Маршруты</a>
+                <a href="/routes/" class="nav__link">Маршруты</a>
               </li>
 
               <li class="nav__item">
-                <a href="services.html" class="nav__link">Услуги</a>
+                <a href="/routes/tokyo-after-dark/" class="nav__link">Tokyo After Dark</a>
               </li>
 
               <li class="nav__item">
@@ -44,7 +44,7 @@
               </li>
 
               <li class="nav__item">
-                <a href="about.html" class="nav__link">О проекте</a>
+                <a href="/#routes" class="nav__link">Подбор</a>
               </li>
             </ul>
           </div>
@@ -57,7 +57,17 @@
     </header>
 
     <nav class="mobile-nav" aria-label="Мобильная навигация">
-      <a href="projects.html" class="mobile-nav__link">
+      <a href="/" class="mobile-nav__link">
+        <svg viewbox="0 0 24 24" aria-hidden="true">
+          <path d="M4 11.5 12 4l8 7.5"></path>
+
+          <path d="M6.5 10.5V20h11v-9.5"></path>
+        </svg>
+
+        <span>Главная</span>
+      </a>
+
+      <a href="/routes/" class="mobile-nav__link">
         <svg viewbox="0 0 24 24" aria-hidden="true">
           <path d="M4 6.5 9 4l6 2.5L20 4v13.5L15 20l-6-2.5L4 20V6.5Z"></path>
 
@@ -65,16 +75,6 @@
         </svg>
 
         <span>Маршруты</span>
-      </a>
-
-      <a href="services.html" class="mobile-nav__link">
-        <svg viewbox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3.5 14.1 8l4.9.6-3.6 3.5.9 4.9-4.3-2.4L7.7 17l.9-4.9L5 8.6 9.9 8 12 3.5Z"></path>
-
-          <path d="M5 20h14"></path>
-        </svg>
-
-        <span>Услуги</span>
       </a>
 
       <a href="/#how-it-works" class="mobile-nav__link">
@@ -89,14 +89,14 @@
         <span>Как это</span>
       </a>
 
-      <a href="about.html" class="mobile-nav__link">
+      <a href="/routes/tokyo-after-dark/" class="mobile-nav__link">
         <svg viewbox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="8.5"></circle>
+          <path d="M4 19c3.8-6.6 8.8-10.7 16-14"></path>
 
-          <path d="M12 10.5V17M12 7.2v.2"></path>
+          <path d="M7 17.5h7.5M9.2 14.2H17M12 10.9h6.5"></path>
         </svg>
 
-        <span>О проекте</span>
+        <span>Tokyo</span>
       </a>
     </nav>
 
@@ -146,677 +146,663 @@
       </div>
     </section>
 
-    <div class="hero-transition" aria-hidden="true">
-      <img src="assets/images/second-block/transition.png" alt="" class="hero-transition__image" data-parallax-layer="" data-depth="1.15" data-transition-parallax="">
-    </div>
+    <div class="hj-home-flow">
+      <div class="hj-bridge-marquee" aria-hidden="true">
+        <div class="hj-bridge-marquee__track">
+          <span>静かな日本 · 山の寺 · 夜の街 · 温泉 · 列車 · 余白 ·</span>
 
-    <div class="hj-bridge-marquee" aria-hidden="true">
-      <div class="hj-bridge-marquee__track">
-        <span>静かな日本 · 山の寺 · 夜の街 · 温泉 · 列車 · 余白 ·</span>
-
-        <span>静かな日本 · 山の寺 · 夜の街 · 温泉 · 列車 · 余白 ·</span>
-      </div>
-    </div>
-
-    <section class="hj-intro-manifest reveal" aria-labelledby="hj-intro-title">
-      <div class="hj-intro-manifest__glow" aria-hidden="true"></div>
-
-      <div class="container">
-        <div class="hj-intro-manifest__header">
-          <span class="section-kicker">Маршруты за пределами стандартных туров</span>
-
-          <h2 class="hj-intro-manifest__title" id="hj-intro-title">Выберите, какой должна ощущаться ваша Япония.</h2>
-
-          <p class="hj-intro-manifest__lead">Слева — настроения маршрута. Откройте вкладку, чтобы увидеть, как мы
-        превращаем картинку и короткое желание в понятную поездку.</p>
+          <span>静かな日本 · 山の寺 · 夜の街 · 温泉 · 列車 · 余白 ·</span>
         </div>
+      </div>
 
-        <div class="hj-intro-tabs" data-intro-tabs="">
-          <div class="hj-intro-tabs__list" role="tablist" aria-label="Настроения маршрута">
-            <button class="hj-intro-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="intro-panel-quiet" id="intro-tab-quiet" data-intro-tab="quiet">
-              <img src="assets/images/second-block/quiet-cities.png" alt="">
+      <section class="hj-intro-manifest reveal" aria-labelledby="hj-intro-title">
+        <div class="hj-intro-manifest__glow" aria-hidden="true"></div>
 
-              <span class="hj-intro-tab__content">
-                <span class="hj-intro-tab__meta">01 · Slow Japan</span>
+        <div class="container">
+          <div class="hj-intro-manifest__header">
+            <span class="section-kicker">Маршруты за пределами стандартных туров</span>
 
-                <span class="hj-intro-tab__title">Тихие города</span>
+            <h2 class="hj-intro-manifest__title" id="hj-intro-title">Выберите, какой должна ощущаться ваша Япония.</h2>
 
-                <span class="hj-intro-tab__text">Старые улицы, рынки утром, маленькие станции.</span>
-              </span>
-            </button>
-
-            <button class="hj-intro-tab" type="button" role="tab" aria-selected="false" aria-controls="intro-panel-night" id="intro-tab-night" data-intro-tab="night">
-              <img src="assets/images/second-block/night-tokyo.png" alt="">
-
-              <span class="hj-intro-tab__content">
-                <span class="hj-intro-tab__meta">02 · After dark</span>
-
-                <span class="hj-intro-tab__title">Ночная Япония</span>
-
-                <span class="hj-intro-tab__text">Неон, бары, винил, поздние поезда и пустые улицы.</span>
-              </span>
-            </button>
-
-            <button class="hj-intro-tab" type="button" role="tab" aria-selected="false" aria-controls="intro-panel-mountains" id="intro-tab-mountains" data-intro-tab="mountains">
-              <img src="assets/images/second-block/onsens.png" alt="">
-
-              <span class="hj-intro-tab__content">
-                <span class="hj-intro-tab__meta">03 · Mountain pause</span>
-
-                <span class="hj-intro-tab__title">Горы и онсэны</span>
-
-                <span class="hj-intro-tab__text">Рёканы, горячие источники, туман и храмы без суеты.</span>
-              </span>
-            </button>
+            <p class="hj-intro-manifest__lead">Слева — настроения маршрута. Откройте вкладку, чтобы увидеть, как мы
+        превращаем картинку и короткое желание в понятную поездку.</p>
           </div>
 
-          <div class="hj-intro-tabs__panels">
-            <article class="hj-intro-panel is-active" role="tabpanel" id="intro-panel-quiet" aria-labelledby="intro-tab-quiet" data-intro-panel="quiet">
-              <div class="hj-intro-panel__image">
+          <div class="hj-intro-tabs" data-intro-tabs="">
+            <div class="hj-intro-tabs__list" role="tablist" aria-label="Настроения маршрута">
+              <button class="hj-intro-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="intro-panel-quiet" id="intro-tab-quiet" data-intro-tab="quiet">
                 <img src="assets/images/second-block/quiet-cities.png" alt="">
-              </div>
 
-              <div class="hj-intro-panel__body">
-                <span class="hj-intro-panel__tag">Kanazawa · Takayama · Kurashiki</span>
+                <span class="hj-intro-tab__content">
+                  <span class="hj-intro-tab__meta">01 · Slow Japan</span>
 
-                <h3>Маршрут, где главное происходит между точками.</h3>
+                  <span class="hj-intro-tab__title">Тихие города</span>
 
-                <p>Мы ставим в центр небольшие города, локальные районы, завтраки на
+                  <span class="hj-intro-tab__text">Старые улицы, рынки утром, маленькие станции.</span>
+                </span>
+              </button>
+
+              <button class="hj-intro-tab" type="button" role="tab" aria-selected="false" aria-controls="intro-panel-night" id="intro-tab-night" data-intro-tab="night">
+                <img src="assets/images/second-block/night-tokyo.png" alt="">
+
+                <span class="hj-intro-tab__content">
+                  <span class="hj-intro-tab__meta">02 · After dark</span>
+
+                  <span class="hj-intro-tab__title">Ночная Япония</span>
+
+                  <span class="hj-intro-tab__text">Неон, бары, винил, поздние поезда и пустые улицы.</span>
+                </span>
+              </button>
+
+              <button class="hj-intro-tab" type="button" role="tab" aria-selected="false" aria-controls="intro-panel-mountains" id="intro-tab-mountains" data-intro-tab="mountains">
+                <img src="assets/images/second-block/onsens.png" alt="">
+
+                <span class="hj-intro-tab__content">
+                  <span class="hj-intro-tab__meta">03 · Mountain pause</span>
+
+                  <span class="hj-intro-tab__title">Горы и онсэны</span>
+
+                  <span class="hj-intro-tab__text">Рёканы, горячие источники, туман и храмы без суеты.</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="hj-intro-tabs__panels">
+              <article class="hj-intro-panel is-active" role="tabpanel" id="intro-panel-quiet" aria-labelledby="intro-tab-quiet" data-intro-panel="quiet">
+                <div class="hj-intro-panel__image">
+                  <img src="assets/images/second-block/quiet-cities.png" alt="">
+                </div>
+
+                <div class="hj-intro-panel__body">
+                  <span class="hj-intro-panel__tag">Kanazawa · Takayama · Kurashiki</span>
+
+                  <h3>Маршрут, где главное происходит между точками.</h3>
+
+                  <p>Мы ставим в центр небольшие города, локальные районы, завтраки на
               рынках, спокойные переезды и места, где можно просто гулять без
               ощущения, что вы что-то пропускаете.</p>
 
-                <ul>
-                  <li>7–10 дней с мягким темпом</li>
+                  <ul>
+                    <li>7–10 дней с мягким темпом</li>
 
-                  <li>Утренние рынки, ремесленные кварталы, маленькие кафе</li>
+                    <li>Утренние рынки, ремесленные кварталы, маленькие кафе</li>
 
-                  <li>Окна для спонтанности и дней без плана</li>
-                </ul>
-              </div>
-            </article>
+                    <li>Окна для спонтанности и дней без плана</li>
+                  </ul>
+                </div>
+              </article>
 
-            <article class="hj-intro-panel" role="tabpanel" id="intro-panel-night" aria-labelledby="intro-tab-night" data-intro-panel="night" hidden>
-              <div class="hj-intro-panel__image">
-                <img src="assets/images/second-block/night-tokyo.png" alt="">
-              </div>
+              <article class="hj-intro-panel" role="tabpanel" id="intro-panel-night" aria-labelledby="intro-tab-night" data-intro-panel="night" hidden>
+                <div class="hj-intro-panel__image">
+                  <img src="assets/images/second-block/night-tokyo.png" alt="">
+                </div>
 
-              <div class="hj-intro-panel__body">
-                <span class="hj-intro-panel__tag">Tokyo · Osaka · Yokohama</span>
+                <div class="hj-intro-panel__body">
+                  <span class="hj-intro-panel__tag">Tokyo · Osaka · Yokohama</span>
 
-                <h3>Япония после заката, без случайных туристических троп.</h3>
+                  <h3>Япония после заката, без случайных туристических троп.</h3>
 
-                <p>Собираем вечерние сцены: районы с хорошим светом, бары на вторых
+                  <p>Собираем вечерние сцены: районы с хорошим светом, бары на вторых
               этажах, поздний рамен, винил, смотровые без очереди и маршруты
               домой последними поездами.</p>
 
-                <ul>
-                  <li>Поздние прогулки с понятной логистикой</li>
+                  <ul>
+                    <li>Поздние прогулки с понятной логистикой</li>
 
-                  <li>Места, где вечер важнее достопримечательностей</li>
+                    <li>Места, где вечер важнее достопримечательностей</li>
 
-                  <li>Дни после ночей сделаны спокойнее</li>
-                </ul>
-              </div>
-            </article>
+                    <li>Дни после ночей сделаны спокойнее</li>
+                  </ul>
+                </div>
+              </article>
 
-            <article class="hj-intro-panel" role="tabpanel" id="intro-panel-mountains" aria-labelledby="intro-tab-mountains" data-intro-panel="mountains" hidden>
-              <div class="hj-intro-panel__image">
-                <img src="assets/images/second-block/onsens.png" alt="">
-              </div>
+              <article class="hj-intro-panel" role="tabpanel" id="intro-panel-mountains" aria-labelledby="intro-tab-mountains" data-intro-panel="mountains" hidden>
+                <div class="hj-intro-panel__image">
+                  <img src="assets/images/second-block/onsens.png" alt="">
+                </div>
 
-              <div class="hj-intro-panel__body">
-                <span class="hj-intro-panel__tag">Kiso · Yamanashi · Hakone</span>
+                <div class="hj-intro-panel__body">
+                  <span class="hj-intro-panel__tag">Kiso · Yamanashi · Hakone</span>
 
-                <h3>Пауза в горах, где маршрут наконец начинает дышать.</h3>
+                  <h3>Пауза в горах, где маршрут наконец начинает дышать.</h3>
 
-                <p>Добавляем рёканы, онсэны, лесные храмы, короткие тропы, утренний
+                  <p>Добавляем рёканы, онсэны, лесные храмы, короткие тропы, утренний
               туман и переезды, которые сами становятся частью путешествия.</p>
 
-                <ul>
-                  <li>1–3 ночи в местах с тишиной</li>
+                  <ul>
+                    <li>1–3 ночи в местах с тишиной</li>
 
-                  <li>Горячие источники, ужины в рёканах, ранние утра</li>
+                    <li>Горячие источники, ужины в рёканах, ранние утра</li>
 
-                  <li>Запасной план на дождь и усталость</li>
-                </ul>
-              </div>
-            </article>
+                    <li>Запасной план на дождь и усталость</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="route-mixer reveal" id="routes" data-route-mixer="">
-      <div class="container">
-        <div class="route-mixer__shell">
-          <div class="route-mixer__intro">
-            <span class="section-kicker">Маршрут можно смешать</span>
+      <section class="route-mixer reveal" id="routes" data-route-mixer="">
+        <div class="container">
+          <div class="route-mixer__shell">
+            <div class="route-mixer__intro">
+              <span class="section-kicker">Маршрут можно смешать</span>
 
-            <h2>Соберите свою пропорцию Японии.</h2>
+              <h2>Соберите свою пропорцию Японии.</h2>
 
-            <p>Выберите несколько ингредиентов поездки. Миксер соберёт пример
+              <p>Выберите несколько ингредиентов поездки. Миксер соберёт пример
           маршрута: не финальное предложение, а первый набросок настроения.</p>
-          </div>
-
-          <div class="route-mixer__workspace">
-            <div class="route-mixer__ingredients" aria-label="Ингредиенты маршрута">
-              <button class="route-mixer-chip is-active" type="button" data-mixer-option="quiet">
-                <span>静</span>
-
-                <strong>Тихие города</strong>
-
-                <small>локальная жизнь</small>
-              </button>
-
-              <button class="route-mixer-chip is-active" type="button" data-mixer-option="night">
-                <span>夜</span>
-
-                <strong>Ночная Япония</strong>
-
-                <small>неон и бары</small>
-              </button>
-
-              <button class="route-mixer-chip" type="button" data-mixer-option="mountains">
-                <span>湯</span>
-
-                <strong>Онсэны</strong>
-
-                <small>горы и рёканы</small>
-              </button>
-
-              <button class="route-mixer-chip" type="button" data-mixer-option="trains">
-                <span>列</span>
-
-                <strong>Поезда</strong>
-
-                <small>окна и переезды</small>
-              </button>
-
-              <button class="route-mixer-chip" type="button" data-mixer-option="food">
-                <span>酒</span>
-
-                <strong>Еда и бары</strong>
-
-                <small>ужины без суеты</small>
-              </button>
-
-              <button class="route-mixer-chip" type="button" data-mixer-option="fuji">
-                <span>富</span>
-
-                <strong>Фудзи</strong>
-
-                <small>виды и озёра</small>
-              </button>
             </div>
 
-            <article class="route-mixer-result" aria-live="polite">
-              <div class="route-mixer-result__top">
-                <span class="route-mixer-result__eyebrow">Получился маршрут</span>
+            <div class="route-mixer__workspace">
+              <div class="route-mixer__ingredients" aria-label="Ингредиенты маршрута">
+                <button class="route-mixer-chip is-active" type="button" data-mixer-option="quiet">
+                  <span>静</span>
 
-                <span class="route-mixer-result__count" data-mixer-count="">2/6</span>
+                  <strong>Тихие города</strong>
+
+                  <small>локальная жизнь</small>
+                </button>
+
+                <button class="route-mixer-chip is-active" type="button" data-mixer-option="night">
+                  <span>夜</span>
+
+                  <strong>Ночная Япония</strong>
+
+                  <small>неон и бары</small>
+                </button>
+
+                <button class="route-mixer-chip" type="button" data-mixer-option="mountains">
+                  <span>湯</span>
+
+                  <strong>Онсэны</strong>
+
+                  <small>горы и рёканы</small>
+                </button>
+
+                <button class="route-mixer-chip" type="button" data-mixer-option="trains">
+                  <span>列</span>
+
+                  <strong>Поезда</strong>
+
+                  <small>окна и переезды</small>
+                </button>
+
+                <button class="route-mixer-chip" type="button" data-mixer-option="food">
+                  <span>酒</span>
+
+                  <strong>Еда и бары</strong>
+
+                  <small>ужины без суеты</small>
+                </button>
+
+                <button class="route-mixer-chip" type="button" data-mixer-option="fuji">
+                  <span>富</span>
+
+                  <strong>Фудзи</strong>
+
+                  <small>виды и озёра</small>
+                </button>
               </div>
 
-              <h3 data-mixer-title="">Тихий город + ночной Токио</h3>
+              <article class="route-mixer-result" aria-live="polite">
+                <div class="route-mixer-result__top">
+                  <span class="route-mixer-result__eyebrow">Получился маршрут</span>
 
-              <p data-mixer-text="">8 дней: медленные кварталы Канадзавы, вечерний поезд в Токио,
+                  <span class="route-mixer-result__count" data-mixer-count="">2/6</span>
+                </div>
+
+                <h3 data-mixer-title="">Тихий город + ночной Токио</h3>
+
+                <p data-mixer-text="">8 дней: медленные кварталы Канадзавы, вечерний поезд в Токио,
             скрытые бары, поздний рамен и свободное утро после ночной прогулки.</p>
 
-              <div class="route-mixer-result__line" aria-hidden="true">
-                <span data-mixer-line="quiet"></span>
+                <div class="route-mixer-result__line" aria-hidden="true">
+                  <span data-mixer-line="quiet"></span>
 
-                <span data-mixer-line="night"></span>
+                  <span data-mixer-line="night"></span>
+                </div>
+
+                <ul class="route-mixer-result__stats">
+                  <li>
+                    <strong data-mixer-days="">8 дней</strong>
+
+                    <span>длина</span>
+                  </li>
+
+                  <li>
+                    <strong data-mixer-pace="">спокойный</strong>
+
+                    <span>темп</span>
+                  </li>
+
+                  <li>
+                    <strong data-mixer-focus="">город + ночь</strong>
+
+                    <span>фокус</span>
+                  </li>
+                </ul>
+
+                <button class="route-mixer-result__button" type="button" data-modal-open="consultation">Обсудить этот микс</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cooperation reveal" id="how-it-works">
+        <div class="container">
+          <div class="cooperation__header">
+            <span class="section-kicker">Как это работает</span>
+
+            <h2 class="cooperation__title">Сначала настроение. Потом маршрут.</h2>
+
+            <p class="cooperation__lead">Мы не начинаем с «день 1 — достопримечательности». Сначала ищем ритм,
+        а потом раскладываем его на переезды, ночёвки, паузы и сцены.</p>
+          </div>
+
+          <div class="cooperation-flow" aria-label="Этапы сборки маршрута">
+            <article class="cooperation-step">
+              <span class="cooperation-step__number">01</span>
+
+              <div class="cooperation-step__body">
+                <span class="cooperation-step__kanji">心</span>
+
+                <h3>Настраиваем компас</h3>
+
+                <p>Темп, сезон, еда, города, транспорт, уровень спонтанности и то, от чего хочется отдохнуть.</p>
               </div>
+            </article>
 
-              <ul class="route-mixer-result__stats">
-                <li>
-                  <strong data-mixer-days="">8 дней</strong>
+            <article class="cooperation-step">
+              <span class="cooperation-step__number">02</span>
 
-                  <span>длина</span>
-                </li>
+              <div class="cooperation-step__body">
+                <span class="cooperation-step__kanji">路</span>
 
-                <li>
-                  <strong data-mixer-pace="">спокойный</strong>
+                <h3>Собираем сцены</h3>
 
-                  <span>темп</span>
-                </li>
+                <p>Поезд после дождя, маленькая гостиница, тихий храм, ужин, город, где есть место для паузы.</p>
+              </div>
+            </article>
 
-                <li>
-                  <strong data-mixer-focus="">город + ночь</strong>
+            <article class="cooperation-step">
+              <span class="cooperation-step__number">03</span>
 
-                  <span>фокус</span>
-                </li>
-              </ul>
+              <div class="cooperation-step__body">
+                <span class="cooperation-step__kanji">駅</span>
 
-              <button class="route-mixer-result__button" type="button" data-modal-open="consultation">Обсудить этот микс</button>
+                <h3>Проверяем переходы</h3>
+
+                <p>Переезды, пересадки, сезонность, билеты, запасные варианты на дождь, свободные вечера и утра без спешки.</p>
+              </div>
             </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="cooperation reveal" id="how-it-works">
-      <div class="container">
-        <div class="cooperation__header">
-          <span class="section-kicker">Как это работает</span>
+      <section class="route-of-month-section reveal">
+        <div class="container">
+          <div class="route-of-month">
+            <div class="route-of-month__stamp" aria-hidden="true">
+              <span>月</span>
 
-          <h2 class="cooperation__title">Сначала настроение. Потом маршрут.</h2>
-
-          <p class="cooperation__lead">Мы не начинаем с «день 1 — достопримечательности». Сначала ищем ритм,
-        а потом раскладываем его на переезды, ночёвки, паузы и сцены.</p>
-        </div>
-
-        <div class="cooperation-flow" aria-label="Этапы сборки маршрута">
-          <article class="cooperation-step">
-            <span class="cooperation-step__number">01</span>
-
-            <div class="cooperation-step__body">
-              <span class="cooperation-step__kanji">心</span>
-
-              <h3>Настраиваем компас</h3>
-
-              <p>Темп, сезон, еда, города, транспорт, уровень спонтанности и то, от чего хочется отдохнуть.</p>
+              <small>route of month</small>
             </div>
-          </article>
 
-          <article class="cooperation-step">
-            <span class="cooperation-step__number">02</span>
+            <div class="route-of-month__content">
+              <span class="section-kicker">Маршрут месяца</span>
 
-            <div class="cooperation-step__body">
-              <span class="cooperation-step__kanji">路</span>
+              <h2>Фудзи, Яманаси и вечерний онсэн</h2>
 
-              <h3>Собираем сцены</h3>
-
-              <p>Поезд после дождя, маленькая гостиница, тихий храм, ужин, город, где есть место для паузы.</p>
-            </div>
-          </article>
-
-          <article class="cooperation-step">
-            <span class="cooperation-step__number">03</span>
-
-            <div class="cooperation-step__body">
-              <span class="cooperation-step__kanji">駅</span>
-
-              <h3>Проверяем переходы</h3>
-
-              <p>Переезды, пересадки, сезонность, билеты, окна для отдыха и запасные варианты на дождь.</p>
-            </div>
-          </article>
-
-          <article class="cooperation-step">
-            <span class="cooperation-step__number">04</span>
-
-            <div class="cooperation-step__body">
-              <span class="cooperation-step__kanji">余</span>
-
-              <h3>Оставляем воздух</h3>
-
-              <p>В маршруте остаются свободные вечера, медленные утра и места, где не нужно ничего успевать.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="ready-services reveal">
-      <div class="container">
-        <div class="route-of-month">
-          <div class="route-of-month__stamp" aria-hidden="true">
-            <span>月</span>
-
-            <small>route of month</small>
-          </div>
-
-          <div class="route-of-month__content">
-            <span class="section-kicker">Маршрут месяца</span>
-
-            <h2>Фудзи, Яманаси и вечерний онсэн</h2>
-
-            <p>Короткая поездка на 4–5 дней для тех, кто хочет увидеть Фудзи без
+              <p>Короткая поездка на 4–5 дней для тех, кто хочет увидеть Фудзи без
           гонки за открытками: озёра, маленькие станции, горячий источник и
           вечер, который лучше не торопить.</p>
 
-            <ul class="route-of-month__meta">
-              <li>
-                <strong>4–5</strong>
+              <ul class="route-of-month__meta">
+                <li>
+                  <strong>4–5</strong>
 
-                <span>дней</span>
-              </li>
+                  <span>дней</span>
+                </li>
 
-              <li>
-                <strong>2</strong>
+                <li>
+                  <strong>2</strong>
 
-                <span>города</span>
-              </li>
+                  <span>города</span>
+                </li>
 
-              <li>
-                <strong>1</strong>
+                <li>
+                  <strong>1</strong>
 
-                <span>онсэ́н-вечер</span>
-              </li>
-            </ul>
+                  <span>онсэ́н-вечер</span>
+                </li>
+              </ul>
 
-            <button type="button" class="route-of-month__button" data-modal-open="consultation">Хочу похожий маршрут</button>
-          </div>
+              <button type="button" class="route-of-month__button" data-modal-open="consultation">Хочу похожий маршрут</button>
+            </div>
 
-          <div class="route-of-month__visual" aria-hidden="true">
-            <img src="assets/images/second-block/onsens.png" alt="">
+            <div class="route-of-month__visual" aria-hidden="true">
+              <img src="assets/images/second-block/onsens.png" alt="">
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="projects reveal">
-      <div class="container">
-        <div class="projects__header">
-          <span class="section-kicker">Сцены маршрута</span>
+      <section class="projects reveal">
+        <div class="container">
+          <div class="projects__header">
+            <span class="section-kicker">Сцены маршрута</span>
 
-          <h2 class="projects__title">Необычная сетка мест, из которых рождается поездка.</h2>
+            <h2 class="projects__title">Необычная сетка мест, из которых рождается поездка.</h2>
 
-          <p class="projects__subtitle">Это не повтор типов маршрутов, а набор сцен: их можно переставлять,
+            <p class="projects__subtitle">Это не повтор типов маршрутов, а набор сцен: их можно переставлять,
         усиливать и соединять в собственный ритм.</p>
+          </div>
+
+          <div class="projects-lab">
+            <a href="/routes/?mood=quiet" class="projects-lab-card projects-lab-card--wide">
+              <img src="assets/images/second-block/quiet-cities.png" alt="">
+
+              <span class="projects-lab-card__index">01</span>
+
+              <div>
+                <h3>Улица после заката</h3>
+
+                <p>Маленький город, тёплый свет, короткая прогулка до ужина.</p>
+              </div>
+            </a>
+
+            <a href="/routes/tokyo-after-dark/" class="projects-lab-card projects-lab-card--tall">
+              <img src="assets/images/second-block/night-tokyo.png" alt="">
+
+              <span class="projects-lab-card__index">02</span>
+
+              <div>
+                <h3>Неоновый поворот</h3>
+
+                <p>Поздний Токио без случайной толпы и с понятным возвращением домой.</p>
+              </div>
+            </a>
+
+            <a href="/routes/" class="projects-lab-card">
+              <img src="assets/images/main-hero/second-layer-fuji.png" alt="">
+
+              <span class="projects-lab-card__index">03</span>
+
+              <div>
+                <h3>Фудзи утром</h3>
+
+                <p>Не открытка, а спокойное окно света и погоды.</p>
+              </div>
+            </a>
+
+            <a href="/routes/" class="projects-lab-card projects-lab-card--dark">
+              <span class="projects-lab-card__index">04</span>
+
+              <div>
+                <h3>Пауза без плана</h3>
+
+                <p>Свободный вечер, который оставляют специально, а не по ошибке.</p>
+              </div>
+            </a>
+
+            <a href="/routes/?mood=mountains" class="projects-lab-card projects-lab-card--wide">
+              <img src="assets/images/second-block/onsens.png" alt="">
+
+              <span class="projects-lab-card__index">05</span>
+
+              <div>
+                <h3>Комната с онсэном</h3>
+
+                <p>Горы, туман, ужин в рёкане и утро без будильника.</p>
+              </div>
+            </a>
+
+            <button class="projects-lab-card projects-lab-card--cta" type="button" data-modal-open="consultation">
+              <span class="projects-lab-card__index">+</span>
+
+              <div>
+                <h3>Собрать сцену с нуля</h3>
+
+                <p>Опишите настроение — мы предложим первые связки мест.</p>
+              </div>
+            </button>
+          </div>
         </div>
+      </section>
 
-        <div class="projects-lab">
-          <a href="projects.html" class="projects-lab-card projects-lab-card--wide">
-            <img src="assets/images/second-block/quiet-cities.png" alt="">
+      <section class="route-control reveal">
+        <div class="container">
+          <div class="route-control__grid">
+            <div class="route-control__main">
+              <span class="section-kicker">Подход и детали</span>
 
-            <span class="projects-lab-card__index">01</span>
+              <h2>Маршрут должен звучать как ваш темп, а не как чужой чек-лист.</h2>
 
-            <div>
-              <h3>Улица после заката</h3>
-
-              <p>Маленький город, тёплый свет, короткая прогулка до ужина.</p>
-            </div>
-          </a>
-
-          <a href="projects.html" class="projects-lab-card projects-lab-card--tall">
-            <img src="assets/images/second-block/night-tokyo.png" alt="">
-
-            <span class="projects-lab-card__index">02</span>
-
-            <div>
-              <h3>Неоновый поворот</h3>
-
-              <p>Поздний Токио без случайной толпы и с понятным возвращением домой.</p>
-            </div>
-          </a>
-
-          <a href="projects.html" class="projects-lab-card">
-            <img src="assets/images/main-hero/second-layer-fuji.png" alt="">
-
-            <span class="projects-lab-card__index">03</span>
-
-            <div>
-              <h3>Фудзи утром</h3>
-
-              <p>Не открытка, а спокойное окно света и погоды.</p>
-            </div>
-          </a>
-
-          <a href="projects.html" class="projects-lab-card projects-lab-card--dark">
-            <span class="projects-lab-card__index">04</span>
-
-            <div>
-              <h3>Пауза без плана</h3>
-
-              <p>Свободный вечер, который оставляют специально, а не по ошибке.</p>
-            </div>
-          </a>
-
-          <a href="projects.html" class="projects-lab-card projects-lab-card--wide">
-            <img src="assets/images/second-block/onsens.png" alt="">
-
-            <span class="projects-lab-card__index">05</span>
-
-            <div>
-              <h3>Комната с онсэном</h3>
-
-              <p>Горы, туман, ужин в рёкане и утро без будильника.</p>
-            </div>
-          </a>
-
-          <button class="projects-lab-card projects-lab-card--cta" type="button" data-modal-open="consultation">
-            <span class="projects-lab-card__index">+</span>
-
-            <div>
-              <h3>Собрать сцену с нуля</h3>
-
-              <p>Опишите настроение — мы предложим первые связки мест.</p>
-            </div>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section class="route-control reveal">
-      <div class="container">
-        <div class="route-control__grid">
-          <div class="route-control__main">
-            <span class="section-kicker">Подход и детали</span>
-
-            <h2>Маршрут должен звучать как ваш темп, а не как чужой чек-лист.</h2>
-
-            <p>Мы объединяем факты, логистику и настроение в одну систему: сколько
+              <p>Мы объединяем факты, логистику и настроение в одну систему: сколько
           дней комфортно ехать, где лучше замедлиться, когда нужен запасной
           план и какие места стоит оставить «для воздуха».</p>
 
-            <div class="route-control__radar" aria-hidden="true">
-              <span>тишина</span>
+              <div class="route-control__radar" aria-hidden="true">
+                <span>тишина</span>
 
-              <span>логистика</span>
+                <span>логистика</span>
 
-              <span>ночь</span>
+                <span>ночь</span>
 
-              <span>еда</span>
+                <span>еда</span>
 
-              <span>горы</span>
+                <span>горы</span>
+              </div>
+            </div>
+
+            <div class="route-control__cards">
+              <article class="route-control-card route-control-card--accent">
+                <strong>6–14 дней</strong>
+
+                <span>оптимальная длина для маршрута с паузами</span>
+              </article>
+
+              <article class="route-control-card">
+                <strong>0</strong>
+
+                <span>остановок «для галочки»</span>
+              </article>
+
+              <article class="route-control-card">
+                <strong>24–48 ч</strong>
+
+                <span>на первую концепцию маршрута</span>
+              </article>
+
+              <article class="route-control-card route-control-card--image">
+                <img src="assets/images/second-block/night-tokyo.png" alt="">
+
+                <span>вечера не менее важны, чем храмы</span>
+              </article>
+            </div>
+
+            <div class="route-control__checklist">
+              <article>
+                <span>季</span>
+
+                <strong>Сезон и погода</strong>
+              </article>
+
+              <article>
+                <span>列</span>
+
+                <strong>JR, автобусы, такси</strong>
+              </article>
+
+              <article>
+                <span>湯</span>
+
+                <strong>Рёканы и онсэны</strong>
+              </article>
+
+              <article>
+                <span>酒</span>
+
+                <strong>Еда и бары</strong>
+              </article>
+
+              <article>
+                <span>雨</span>
+
+                <strong>План Б на дождь</strong>
+              </article>
+
+              <article>
+                <span>余</span>
+
+                <strong>Дни без спешки</strong>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews reveal">
+        <div class="container">
+          <div class="reviews__header">
+            <div>
+              <span class="section-kicker">После поездки</span>
+
+              <h2 class="reviews__title">Что люди вспоминают, когда маршрут не спешит.</h2>
+            </div>
+
+            <div class="reviews__nav">
+              <button class="reviews__arrow" id="prevBtn" aria-label="Предыдущий отзыв">
+                <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                  <path d="M14.5 5.5 8 12l6.5 6.5"></path>
+                </svg>
+              </button>
+
+              <button class="reviews__arrow" id="nextBtn" aria-label="Следующий отзыв">
+                <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                  <path d="M9.5 5.5 16 12l-6.5 6.5"></path>
+                </svg>
+              </button>
             </div>
           </div>
 
-          <div class="route-control__cards">
-            <article class="route-control-card route-control-card--accent">
-              <strong>6–14 дней</strong>
+          <div class="reviews__slider-viewport" id="sliderViewport">
+            <div class="reviews__track" id="sliderTrack">
+              <article class="review-card">
+                <span class="review-card__quote">“</span>
 
-              <span>оптимальная длина для маршрута с паузами</span>
-            </article>
+                <div class="review-card__info">
+                  <div class="review-card__name">Анна и Кирилл</div>
 
-            <article class="route-control-card">
-              <strong>0</strong>
+                  <p class="review-card__role">Токио · Канадзава · Ното</p>
+                </div>
 
-              <span>остановок «для галочки»</span>
-            </article>
-
-            <article class="route-control-card">
-              <strong>24–48 ч</strong>
-
-              <span>на первую концепцию маршрута</span>
-            </article>
-
-            <article class="route-control-card route-control-card--image">
-              <img src="assets/images/second-block/night-tokyo.png" alt="">
-
-              <span>вечера не менее важны, чем храмы</span>
-            </article>
-          </div>
-
-          <div class="route-control__checklist">
-            <article>
-              <span>季</span>
-
-              <strong>Сезон и погода</strong>
-            </article>
-
-            <article>
-              <span>列</span>
-
-              <strong>JR, автобусы, такси</strong>
-            </article>
-
-            <article>
-              <span>湯</span>
-
-              <strong>Рёканы и онсэны</strong>
-            </article>
-
-            <article>
-              <span>酒</span>
-
-              <strong>Еда и бары</strong>
-            </article>
-
-            <article>
-              <span>雨</span>
-
-              <strong>План Б на дождь</strong>
-            </article>
-
-            <article>
-              <span>余</span>
-
-              <strong>Дни без спешки</strong>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="reviews reveal">
-      <div class="container">
-        <div class="reviews__header">
-          <div>
-            <span class="section-kicker">После поездки</span>
-
-            <h2 class="reviews__title">Что люди вспоминают, когда маршрут не спешит.</h2>
-          </div>
-
-          <div class="reviews__nav">
-            <button class="reviews__arrow" id="prevBtn" aria-label="Предыдущий отзыв">
-              <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
-                <path d="M14.5 5.5 8 12l6.5 6.5"></path>
-              </svg>
-            </button>
-
-            <button class="reviews__arrow" id="nextBtn" aria-label="Следующий отзыв">
-              <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
-                <path d="M9.5 5.5 16 12l-6.5 6.5"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="reviews__slider-viewport" id="sliderViewport">
-          <div class="reviews__track" id="sliderTrack">
-            <article class="review-card">
-              <span class="review-card__quote">“</span>
-
-              <div class="review-card__info">
-                <div class="review-card__name">Анна и Кирилл</div>
-
-                <p class="review-card__role">Токио · Канадзава · Ното</p>
-              </div>
-
-              <p class="review-card__text">Больше всего запомнились не большие достопримечательности, а вечер
+                <p class="review-card__text">Больше всего запомнились не большие достопримечательности, а вечер
             после дождя, маленький бар и поезд вдоль моря. Именно так мы и
             хотели почувствовать Японию.</p>
 
-              <div class="review-card__tag">медленный маршрут</div>
-            </article>
+                <div class="review-card__tag">медленный маршрут</div>
+              </article>
 
-            <article class="review-card">
-              <span class="review-card__quote">“</span>
+              <article class="review-card">
+                <span class="review-card__quote">“</span>
 
-              <div class="review-card__info">
-                <div class="review-card__name">Марина</div>
+                <div class="review-card__info">
+                  <div class="review-card__name">Марина</div>
 
-                <p class="review-card__role">Киото · Кисо · онсэны</p>
-              </div>
+                  <p class="review-card__role">Киото · Кисо · онсэны</p>
+                </div>
 
-              <p class="review-card__text">Я боялась логистики, но всё было разложено спокойно: где выйти, где
+                <p class="review-card__text">Я боялась логистики, но всё было разложено спокойно: где выйти, где
             оставить багаж, когда не спешить. Получилась поездка без гонки.</p>
 
-              <div class="review-card__tag">горы</div>
-            </article>
+                <div class="review-card__tag">горы</div>
+              </article>
 
-            <article class="review-card">
-              <span class="review-card__quote">“</span>
+              <article class="review-card">
+                <span class="review-card__quote">“</span>
 
-              <div class="review-card__info">
-                <div class="review-card__name">Илья</div>
+                <div class="review-card__info">
+                  <div class="review-card__name">Илья</div>
 
-                <p class="review-card__role">ночной Токио</p>
-              </div>
+                  <p class="review-card__role">ночной Токио</p>
+                </div>
 
-              <p class="review-card__text">Маршрут был похож на плейлист: винил, неон, поздний рамен,
+                <p class="review-card__text">Маршрут был похож на плейлист: винил, неон, поздний рамен,
             смотровая без очереди и переулки, куда я сам бы точно не дошёл.</p>
 
-              <div class="review-card__tag">город</div>
-            </article>
+                <div class="review-card__tag">город</div>
+              </article>
 
-            <article class="review-card">
-              <span class="review-card__quote">“</span>
+              <article class="review-card">
+                <span class="review-card__quote">“</span>
 
-              <div class="review-card__info">
-                <div class="review-card__name">Саша</div>
+                <div class="review-card__info">
+                  <div class="review-card__name">Саша</div>
 
-                <p class="review-card__role">Фудзи · Яманаси</p>
-              </div>
+                  <p class="review-card__role">Фудзи · Яманаси</p>
+                </div>
 
-              <p class="review-card__text">За пять дней было ощущение настоящего путешествия: красиво, тихо,
+                <p class="review-card__text">За пять дней было ощущение настоящего путешествия: красиво, тихо,
             без лишнего героизма и с очень хорошими местами для остановок.</p>
 
-              <div class="review-card__tag">короткая поездка</div>
-            </article>
+                <div class="review-card__tag">короткая поездка</div>
+              </article>
+            </div>
           </div>
+
+          <div class="reviews__pagination" id="pagination"></div>
         </div>
+      </section>
 
-        <div class="reviews__pagination" id="pagination"></div>
-      </div>
-    </section>
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__panel">
+            <div class="footer__brand">
+              <a href="/" class="footer__logo" aria-label="Hidden Japan, на главную">Hidden Japan</a>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer__panel">
-          <div class="footer__brand">
-            <a href="/" class="footer__logo" aria-label="Hidden Japan, на главную">Hidden Japan</a>
-
-            <p>Авторские маршруты по необычной Японии: тихие города, ночные улицы,
+              <p>Авторские маршруты по необычной Японии: тихие города, ночные улицы,
           горные храмы, поезда, онсэны и паузы, которые не хочется ускорять.</p>
+            </div>
+
+            <div class="footer__cta">
+              <span>旅の余白</span>
+
+              <h2>Начнём с настроения?</h2>
+
+              <button type="button" data-modal-open="consultation">Подобрать маршрут</button>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навигация в футере">
+              <a href="/">Главная</a>
+
+              <a href="/routes/">Маршруты</a>
+
+              <a href="/routes/tokyo-after-dark/">Tokyo After Dark</a>
+
+              <a href="/#how-it-works">Как это работает</a>
+            </nav>
+
+            <div class="footer__contacts">
+              <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+
+              <a href="mailto:hello@hidden-japan.example">hello@hidden-japan.example</a>
+
+              <span>Онлайн-консультации из любой точки мира</span>
+            </div>
           </div>
 
-          <div class="footer__cta">
-            <span>旅の余白</span>
+          <div class="footer__bottom">
+            <span>© Hidden Japan</span>
 
-            <h2>Начнём с настроения?</h2>
-
-            <button type="button" data-modal-open="consultation">Подобрать маршрут</button>
-          </div>
-
-          <nav class="footer__nav" aria-label="Навигация в футере">
-            <a href="projects.html">Маршруты</a>
-
-            <a href="services.html">Услуги</a>
-
-            <a href="/#how-it-works">Как это работает</a>
-
-            <a href="about.html">О проекте</a>
-          </nav>
-
-          <div class="footer__contacts">
-            <a href="tel:+70000000000">+7 (000) 000-00-00</a>
-
-            <a href="mailto:hello@hidden-japan.example">hello@hidden-japan.example</a>
-
-            <span>Онлайн-консультации из любой точки мира</span>
+            <span>FUJI · YAMANASHI · TOKYO · KISO</span>
           </div>
         </div>
-
-        <div class="footer__bottom">
-          <span>© Hidden Japan</span>
-
-          <span>FUJI · YAMANASHI · TOKYO · KISO</span>
-        </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
 
     <div class="modal-overlay" id="modalOverlay">
       <div class="modal-container">
@@ -915,8 +901,6 @@
       </div>
     </div>
 
-    <script src="assets/vendor.min.js"></script>
-
-    <script src="assets/theme.min.js"></script>
+    <script src="/assets/theme.min.js"></script>
   </body>
 </html>

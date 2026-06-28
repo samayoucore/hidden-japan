@@ -1,0 +1,73 @@
+<section class="route-mixer reveal" id="routes" data-route-mixer>
+  <div class="container">
+    <div class="route-mixer__shell">
+      <div class="route-mixer__intro">
+        <span class="section-kicker">Маршрут можно смешать</span>
+        <h2>Соберите свою пропорцию Японии.</h2>
+        <p>
+          Выберите несколько ингредиентов поездки. Миксер соберёт пример
+          маршрута: не финальное предложение, а первый набросок настроения.
+        </p>
+      </div>
+
+      <div class="route-mixer__workspace">
+        <div class="route-mixer__ingredients" aria-label="Ингредиенты маршрута">
+          <button class="route-mixer-chip is-active" type="button" data-mixer-option="quiet">
+            <span>静</span>
+            <strong>Тихие города</strong>
+            <small>локальная жизнь</small>
+          </button>
+          <button class="route-mixer-chip is-active" type="button" data-mixer-option="night">
+            <span>夜</span>
+            <strong>Ночная Япония</strong>
+            <small>неон и бары</small>
+          </button>
+          <button class="route-mixer-chip" type="button" data-mixer-option="mountains">
+            <span>湯</span>
+            <strong>Онсэны</strong>
+            <small>горы и рёканы</small>
+          </button>
+          <button class="route-mixer-chip" type="button" data-mixer-option="trains">
+            <span>列</span>
+            <strong>Поезда</strong>
+            <small>окна и переезды</small>
+          </button>
+          <button class="route-mixer-chip" type="button" data-mixer-option="food">
+            <span>酒</span>
+            <strong>Еда и бары</strong>
+            <small>ужины без суеты</small>
+          </button>
+          <button class="route-mixer-chip" type="button" data-mixer-option="fuji">
+            <span>富</span>
+            <strong>Фудзи</strong>
+            <small>виды и озёра</small>
+          </button>
+        </div>
+
+        <article class="route-mixer-result" aria-live="polite">
+          <div class="route-mixer-result__top">
+            <span class="route-mixer-result__eyebrow">Получился маршрут</span>
+            <span class="route-mixer-result__count" data-mixer-count>2/6</span>
+          </div>
+          <h3 data-mixer-title>Тихий город + ночной Токио</h3>
+          <p data-mixer-text>
+            8 дней: медленные кварталы Канадзавы, вечерний поезд в Токио,
+            скрытые бары, поздний рамен и свободное утро после ночной прогулки.
+          </p>
+          <div class="route-mixer-result__line" aria-hidden="true">
+            <span data-mixer-line="quiet"></span>
+            <span data-mixer-line="night"></span>
+          </div>
+          <ul class="route-mixer-result__stats">
+            <li><strong data-mixer-days>8 дней</strong><span>длина</span></li>
+            <li><strong data-mixer-pace>спокойный</strong><span>темп</span></li>
+            <li><strong data-mixer-focus>город + ночь</strong><span>фокус</span></li>
+          </ul>
+          <button class="route-mixer-result__button" type="button" data-modal-open="consultation">
+            Обсудить этот микс
+          </button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>

@@ -12,12 +12,17 @@
   transform: translateY(0);
 }
 
+.ui-reveal--instant {
+  transition-duration: 0s;
+}
+
 .ui-pointer-card {
   --ui-cursor-x: 50%;
   --ui-cursor-y: 50%;
 
   position: relative;
   overflow: hidden;
+  isolation: isolate;
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease,
@@ -35,545 +40,67 @@
     background:
       radial-gradient(
         circle at var(--ui-cursor-x) var(--ui-cursor-y),
-        rgba(249, 189, 102, 0.07),
-        rgba(249, 189, 102, 0.025) 24%,
-        transparent 42%
+        rgba(249, 189, 102, 0.08),
+        rgba(249, 189, 102, 0.026) 24%,
+        transparent 44%
       );
     transition: opacity 0.3s ease;
   }
 
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 24px rgba(11, 10, 6, 0.045);
-
-    &::before {
-      opacity: 1;
-    }
-  }
-}
-
-.ui-gradient-card {
-  &::before {
-    background:
-      radial-gradient(
-        circle at var(--ui-cursor-x) var(--ui-cursor-y),
-        rgba(249, 189, 102, 0.22),
-        rgba(249, 189, 102, 0.12) 24%,
-        rgba(46, 47, 64, 0.08) 42%,
-        transparent 58%
-      );
+  &:hover::before {
+    opacity: 1;
   }
 
-  &:hover {
-    box-shadow: 0 14px 28px rgba(249, 189, 102, 0.12);
-
-    &::before {
-      opacity: 0.72;
-    }
-  }
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: 0.2;
-    background:
-      linear-gradient(
-        120deg,
-        rgba(46, 47, 64, 0) 0%,
-        rgba(249, 189, 102, 0.14) 24%,
-        rgba(46, 47, 64, 0.1) 46%,
-        rgba(249, 189, 102, 0.16) 68%,
-        rgba(46, 47, 64, 0) 100%
-      );
-    background-size: 220% 220%;
-    animation: ui-gradient-flow 16s ease-in-out infinite;
-  }
-
-  > * {
-    position: relative;
-    z-index: 1;
-  }
 }
 
-.kurs-custom__banner.ui-gradient-card > .kurs-custom__banner-visual {
-  position: absolute;
-  z-index: 1;
-}
-
-.kurs-custom__banner.ui-gradient-card > .kurs-custom__banner-content {
-  position: relative;
-  z-index: 2;
-}
-
-.ui-gradient-flow-card {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    pointer-events: none;
-    opacity: 0.16;
-    background:
-      linear-gradient(
-        120deg,
-        rgba(46, 47, 64, 0) 0%,
-        rgba(249, 189, 102, 0.14) 24%,
-        rgba(46, 47, 64, 0.1) 46%,
-        rgba(249, 189, 102, 0.16) 68%,
-        rgba(46, 47, 64, 0) 100%
-      );
-    background-size: 220% 220%;
-    animation: ui-gradient-flow 16s ease-in-out infinite;
-  }
-
-  > * {
-    position: relative;
-    z-index: 2;
-  }
-}
-
-.ui-gray-surface {
-  --ui-cursor-x: 50%;
-  --ui-cursor-y: 50%;
-
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: -1px 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: 0;
-    background:
-      radial-gradient(
-        360px circle at var(--ui-cursor-x) var(--ui-cursor-y),
-        rgba(249, 189, 102, 0.07),
-        rgba(92, 85, 104, 0.13) 34%,
-        rgba(246, 233, 214, 0.16) 48%,
-        transparent 68%
-      );
-    transition: opacity 0.3s ease;
-  }
-
-  &.is-gray-surface-active::after {
-    opacity: 0.72;
-  }
-
-  > * {
-    position: relative;
-    z-index: 1;
-  }
-}
-
-.service-card.ui-gray-surface .service-card__content {
-  z-index: 2;
-}
-
-.service-card.ui-gray-surface .service-card__img {
-  position: absolute;
-  z-index: 1;
-}
-
-.ready-services__showcase.ui-gray-surface .ready-services__content {
-  z-index: 2;
-}
-
-.ready-services__showcase.ui-gray-surface .ready-services__visual {
-  position: absolute;
-  z-index: 1;
-}
-
-@include ui-media-down(md) {
-  .ready-services__showcase.ui-gray-surface .ready-services__visual {
-    position: relative;
-  }
-}
-
-.service-card,
-.card-service,
-.advantages__item,
-.cooperation-card,
-.cooperation-cta,
-.trust-banner,
-.web-services-cta,
-.mobile-apps-cta,
-.custom-software-cta,
-.corporate-learning-cta,
-.nopcommerce-cta,
-.case-conclusion,
-.case-gray-block,
-.case-info-card,
-.case-result-card,
-.case-video-card,
-.custom-software-pricing__request,
-.import-replacement .card--dark,
-.ui-card,
-.web-services-card,
-.mobile-apps-card,
-.custom-software-card,
-.custom-software-role,
-.about-experience__intro,
-.about-experience__placeholder,
-.about-experience__years,
-.about-clients__content,
-.about-clients__logos,
-.corporate-learning-card,
-.corporate-learning-stack-card,
-.corporate-learning-role,
-.nopcommerce-benefit,
-.nopcommerce-service-card,
-.nopcommerce-stack-card,
-.nopcommerce-role,
-.kurs-benefit-card,
-.kurs-start-card,
-.kurs-custom-card,
-.kurs-custom__banner,
-.kurs-role-card,
-.kurs-price-card,
-.kurs-pricing__addons article,
-.contacts-info-card,
-.services-stack-card {
-  isolation: isolate;
-}
-
-.service-card__img,
-.card-service__image-wrapper img,
-.advantages__image-stub img,
-.web-services-hero__image,
-.mobile-apps-hero__image,
-.custom-software-hero__image,
-.about-hero__video,
-.ui-card__image-box .ui-card__img,
-.about-experience__photo img,
-.corporate-learning-hero__image,
-.nopcommerce-hero__image,
-.kurs-hero__image,
-.kurs-feature-card__mockup,
-.kurs-custom-panel__visual img,
-.kurs-custom-panel__photo img,
-.kurs-custom__banner-visual img,
-.case-hero__image img,
-.case-figure img,
-.case-split-block__visual img {
+.hj-intro-tab img,
+.hj-intro-panel__image img,
+.route-of-month__visual img,
+.projects-lab-card img,
+.route-control-card img,
+.route-featured__media img,
+.route-card__media img,
+.route-intro__artifact img,
+.route-day__image img,
+.route-gallery__item img,
+.route-similar__grid img {
   transition:
     transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 0.35s ease;
-  animation: ui-visual-breathe 8s ease-in-out infinite;
+    opacity 0.35s ease,
+    filter 0.35s ease;
   will-change: transform;
-}
-
-.service-card:nth-child(2n) .service-card__img,
-.card-service:nth-child(2n) .card-service__image-wrapper img,
-.advantages__item:nth-child(2n) .advantages__image-stub img {
-  animation-delay: -3.5s;
-}
-
-.service-card:hover .service-card__img {
-  transform: translate3d(-4px, -4px, 0) scale(1.01);
-}
-
-.card-service:hover .card-service__image-wrapper img,
-.advantages__item:hover .advantages__image-stub img,
-.ui-card:hover .ui-card__image-box .ui-card__img {
-  transform: translate3d(0, -4px, 0) scale(1.015);
-}
-
-.cooperation-card__icon,
-.mobile-apps-icon-placeholder,
-.custom-software-icon-placeholder,
-.corporate-learning-icon,
-.nopcommerce-icon,
-.kurs-icon,
-.kurs-custom-card__icon,
-.contacts-info-card__icon {
-  transition:
-    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 0.35s ease;
-  animation: ui-icon-breathe 9s ease-in-out infinite;
-}
-
-.cooperation-card:nth-child(2n) .cooperation-card__icon,
-.mobile-apps-card:nth-child(2n) .mobile-apps-icon-placeholder,
-.custom-software-card:nth-child(2n) .custom-software-icon-placeholder,
-.corporate-learning-card:nth-child(2n) .corporate-learning-icon,
-.corporate-learning-role:nth-child(2n) .corporate-learning-icon,
-.nopcommerce-role:nth-child(2n) .nopcommerce-icon,
-.kurs-benefit-card:nth-child(2n) .kurs-icon,
-.kurs-role-card:nth-child(2n) .kurs-icon,
-.kurs-pricing__addons article:nth-child(2n) .kurs-icon,
-.kurs-custom-card:nth-child(2n) .kurs-custom-card__icon,
-.contacts-info-card:nth-child(2n) .contacts-info-card__icon {
-  animation-delay: -4s;
-}
-
-.cooperation-card:hover .cooperation-card__icon,
-.mobile-apps-card:hover .mobile-apps-icon-placeholder,
-.custom-software-card:hover .custom-software-icon-placeholder,
-.corporate-learning-card:hover .corporate-learning-icon,
-.corporate-learning-role:hover .corporate-learning-icon,
-.nopcommerce-role:hover .nopcommerce-icon,
-.kurs-benefit-card:hover .kurs-icon,
-.kurs-role-card:hover .kurs-icon,
-.kurs-pricing__addons article:hover .kurs-icon,
-.kurs-custom-card:hover .kurs-custom-card__icon,
-.contacts-info-card:hover .contacts-info-card__icon {
-  transform: translateY(-2px);
-  background-color: rgba(92, 85, 104, 0.8);
-}
-
-.services-stack-card__tags span,
-.corporate-learning-stack-card__tags span,
-.nopcommerce-stack-card__tags span,
-.nopcommerce-service-card__tags span,
-.case-stack__list span,
-.service-card__tags span {
-  transition:
-    transform 0.25s ease,
-    background-color 0.25s ease,
-    color 0.25s ease;
-}
-
-.services-stack-card:hover .services-stack-card__tags span,
-.corporate-learning-stack-card:hover .corporate-learning-stack-card__tags span,
-.nopcommerce-stack-card:hover .nopcommerce-stack-card__tags span,
-.nopcommerce-service-card:hover .nopcommerce-service-card__tags span,
-.case-stack:hover .case-stack__list span,
-.service-card:hover .service-card__tags span {
-  transform: translateY(-1px);
-  background-color: var(--color-surface);
-  color: var(--color-text);
-}
-
-.contacts-socials__link,
-.footer__contact-icon {
-  transition:
-    transform 0.28s ease,
-    background-color 0.28s ease,
-    color 0.28s ease;
-}
-
-.contacts-socials__link:hover {
-  transform: translateY(-2px) scale(1.03);
-}
-
-.footer__contact:hover .footer__contact-icon {
-  transform: translateX(3px);
-}
-
-.hero__bg-decor::before,
-.hero__bg-decor::after,
-.services-page__decor::before,
-.services-page__decor::after,
-.contacts-page__decor::before,
-.contacts-page__decor::after,
-.web-services-hero::before,
-.web-services-hero::after,
-.mobile-apps-hero::before,
-.mobile-apps-hero::after,
-.custom-software-hero::before,
-.custom-software-hero::after,
-.about-hero::before,
-.about-hero::after,
-.corporate-learning-hero::before,
-.corporate-learning-hero::after,
-.nopcommerce-hero::before,
-.nopcommerce-hero::after,
-.kurs-hero::before,
-.kurs-hero::after,
-.projects-page__decor::before,
-.projects-page__decor::after,
-.articles-page__decor::before,
-.articles-page__decor::after,
-.case-detail-page__decor::before,
-.case-detail-page__decor::after {
-  box-sizing: border-box;
-  opacity: 1;
-  border-color: rgba(246, 233, 214, 0.16);
-  background:
-    conic-gradient(
-      from 0deg,
-      transparent 0deg,
-      transparent 252deg,
-      rgba(46, 47, 64, 0.04) 270deg,
-      rgba(249, 189, 102, 0.42) 296deg,
-      rgba(249, 189, 102, 0.22) 318deg,
-      transparent 360deg
-    );
-  -webkit-mask:
-    radial-gradient(
-      farthest-side,
-      transparent calc(100% - 6px),
-      #000 calc(100% - 5px),
-      #000 calc(100% - 1px),
-      transparent 100%
-    );
-  mask:
-    radial-gradient(
-      farthest-side,
-      transparent calc(100% - 6px),
-      #000 calc(100% - 5px),
-      #000 calc(100% - 1px),
-      transparent 100%
-    );
-  animation: ui-hero-orbit 20s linear infinite;
-  will-change: transform;
-}
-
-.hero__bg-decor::after,
-.services-page__decor::after,
-.contacts-page__decor::after,
-.web-services-hero::after,
-.mobile-apps-hero::after,
-.custom-software-hero::after,
-.about-hero::after,
-.corporate-learning-hero::after,
-.nopcommerce-hero::after,
-.kurs-hero::after,
-.projects-page__decor::after,
-.articles-page__decor::after,
-.case-detail-page__decor::after {
-  animation-duration: 30s;
-  animation-direction: reverse;
-}
-
-@keyframes ui-gradient-flow {
-  0%,
-  100% {
-    background-position: 0% 50%;
-    opacity: 0.14;
-  }
-
-  50% {
-    background-position: 100% 50%;
-    opacity: 0.26;
-  }
-}
-
-@keyframes ui-hero-orbit {
-  from {
-    transform: translateX(-50%) rotate(0deg);
-  }
-
-  to {
-    transform: translateX(-50%) rotate(360deg);
-  }
-}
-
-@keyframes ui-visual-breathe {
-  0%,
-  100% {
-    filter: saturate(1);
-  }
-
-  50% {
-    filter: saturate(1.05) drop-shadow(0 10px 18px rgba(249, 189, 102, 0.08));
-  }
-}
-
-@keyframes ui-icon-breathe {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgba(249, 189, 102, 0);
-  }
-
-  50% {
-    box-shadow: 0 8px 20px rgba(249, 189, 102, 0.08);
-  }
 }
 
 @media (hover: none), (pointer: coarse) {
   .ui-pointer-card:hover {
     transform: none;
     box-shadow: none;
-    filter: none;
-  }
-
-  .ui-gray-surface::after {
-    opacity: 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .ui-reveal,
   .ui-pointer-card,
-  .ui-gray-surface,
-  .ui-gray-surface::after,
-  .ui-gradient-flow-card::after,
-  .service-card__img,
-  .card-service__image-wrapper img,
-  .advantages__image-stub img,
-  .web-services-hero__image,
-  .mobile-apps-hero__image,
-  .custom-software-hero__image,
-  .about-hero__video,
-  .ui-card__image-box .ui-card__img,
-  .about-experience__photo img,
-  .corporate-learning-hero__image,
-  .nopcommerce-hero__image,
-  .kurs-hero__image,
-  .kurs-feature-card__mockup,
-  .kurs-custom-panel__visual img,
-  .kurs-custom-panel__photo img,
-  .kurs-custom__banner-visual img,
-  .case-hero__image img,
-  .case-figure img,
-  .case-split-block__visual img,
-  .ui-gradient-card::after,
-  .hero__bg-decor::before,
-  .hero__bg-decor::after,
-  .services-page__decor::before,
-  .services-page__decor::after,
-  .contacts-page__decor::before,
-  .contacts-page__decor::after,
-  .web-services-hero::before,
-  .web-services-hero::after,
-  .mobile-apps-hero::before,
-  .mobile-apps-hero::after,
-  .custom-software-hero::before,
-  .custom-software-hero::after,
-  .about-hero::before,
-  .about-hero::after,
-  .corporate-learning-hero::before,
-  .corporate-learning-hero::after,
-  .nopcommerce-hero::before,
-  .nopcommerce-hero::after,
-  .kurs-hero::before,
-  .kurs-hero::after,
-  .projects-page__decor::before,
-  .projects-page__decor::after,
-  .articles-page__decor::before,
-  .articles-page__decor::after,
-  .case-detail-page__decor::before,
-  .case-detail-page__decor::after,
-  .cooperation-card__icon,
-  .mobile-apps-icon-placeholder,
-  .custom-software-icon-placeholder,
-  .corporate-learning-icon,
-  .nopcommerce-icon,
-  .kurs-icon,
-  .kurs-custom-card__icon,
-  .contacts-info-card__icon {
-    animation: none !important;
-    transition: none !important;
-    transform: none !important;
-    filter: none !important;
+  .hj-intro-tab img,
+  .hj-intro-panel__image img,
+  .route-of-month__visual img,
+  .projects-lab-card img,
+  .route-control-card img,
+  .routes-hero__media img,
+  .route-hero__media img,
+  .route-featured__media img,
+  .route-card__media img,
+  .route-intro__artifact img,
+  .route-day__image img,
+  .route-gallery__item img,
+  .route-similar__grid img {
+    animation: none;
+    transition: none;
+    transform: none;
+    filter: none;
   }
 
   .ui-reveal {
     opacity: 1;
-  }
-
-  .ui-gray-surface::after {
-    opacity: 0 !important;
   }
 }

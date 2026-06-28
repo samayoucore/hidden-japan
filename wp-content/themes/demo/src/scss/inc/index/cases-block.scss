@@ -16,21 +16,19 @@
   }
 
   &__title {
+    @include ui-page-title;
     max-width: none;
     margin: 0;
-    font-size: clamp(30px, 3.45vw, 50px);
     font-weight: 800;
-    line-height: 0.98;
-    letter-spacing: -0.07em;
+    line-height: 1;
+    letter-spacing: 0;
     white-space: nowrap;
   }
 
   &__subtitle {
+    @include ui-body-text(17px, 162%);
     max-width: 680px;
     margin: 22px 0 0;
-    color: var(--color-text-muted);
-    font-size: 17px;
-    line-height: 1.62;
   }
 }
 
@@ -81,6 +79,7 @@
     position: absolute;
     top: 20px;
     left: 20px;
+    z-index: 2;
     color: var(--color-accent);
     font-size: 11px;
     font-weight: 900;
@@ -88,20 +87,22 @@
   }
 
   h3 {
+    @include ui-card-title(clamp(22px, 2.4vw, 36px), 0);
     max-width: 420px;
     margin: 0;
-    font-size: clamp(22px, 2.4vw, 36px);
     font-weight: 800;
-    line-height: 0.98;
-    letter-spacing: -0.055em;
+    line-height: 1;
   }
 
   p {
+    @include ui-body-text(14px, 150%);
     max-width: 520px;
     margin: 14px 0 0;
-    color: var(--color-text-muted);
-    font-size: 14px;
-    line-height: 1.5;
+  }
+
+  > div {
+    position: relative;
+    z-index: 2;
   }
 
   &:nth-child(1) {
@@ -197,9 +198,27 @@
 
   .projects-lab-card,
   .projects-lab-card--wide,
-  .projects-lab-card--tall {
+  .projects-lab-card--tall,
+  .projects-lab-card--cta,
+  .projects-lab-card.projects-lab-card--cta {
     grid-column: auto;
     grid-row: auto;
-    min-height: 260px;
+    min-height: 230px;
+  }
+}
+
+@media (max-width: 420px) {
+  .projects-lab {
+    grid-auto-rows: minmax(210px, auto);
+  }
+
+  .projects-lab-card,
+  .projects-lab-card--wide,
+  .projects-lab-card--tall,
+  .projects-lab-card--cta,
+  .projects-lab-card.projects-lab-card--cta {
+    min-height: 210px;
+    padding: 20px 18px;
+    border-radius: 22px;
   }
 }

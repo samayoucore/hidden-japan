@@ -9,6 +9,22 @@ body {
   background: var(--color-bg);
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(249, 189, 102, 0.72);
+  outline-offset: 4px;
+}
+
 button,
 input,
 optgroup,
@@ -101,5 +117,11 @@ textarea {
     &::before {
       width: 28px;
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

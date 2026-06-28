@@ -78,7 +78,6 @@ async function js() {
   await esbuild.build({
     entryPoints: {
       'theme.min': 'src/js/theme.js',
-      'vendor.min': 'src/js/vendor.js',
     },
     bundle: true,
     minify: !isDev,

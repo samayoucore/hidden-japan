@@ -4,7 +4,6 @@ if (hero) {
   document.body.classList.add("home-page");
 
   const layers = Array.from(document.querySelectorAll("[data-parallax-layer]"));
-  const transitionLayer = document.querySelector("[data-transition-parallax]");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const canUseParallax =
     window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
@@ -56,32 +55,6 @@ if (hero) {
       targetX = 0;
       targetY = 0;
       requestRender();
-    });
-  }
-
-  if (transitionLayer && !reduceMotion.matches) {
-    let scrollFrameId = null;
-
-    const updateTransitionScroll = () => {
-      const rect = hero.getBoundingClientRect();
-      const progress = Math.min(Math.max(-rect.top / rect.height, 0), 1);
-
-      transitionLayer.style.setProperty(
-        "--transition-scroll-y",
-        `${(progress * 34).toFixed(2)}px`,
-      );
-      scrollFrameId = null;
-    };
-
-    const requestTransitionScroll = () => {
-      if (scrollFrameId === null) {
-        scrollFrameId = window.requestAnimationFrame(updateTransitionScroll);
-      }
-    };
-
-    updateTransitionScroll();
-    window.addEventListener("scroll", requestTransitionScroll, {
-      passive: true,
     });
   }
 }

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="" />
 
-    <link rel="stylesheet" href="assets/theme.min.css" />
+    <link rel="stylesheet" href="/assets/theme.min.css" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%230B0A06'/%3E%3Cpath%20d='M16%2040V18h6v8h20v-8h6v22h-6v-9H22v9h-6Z'%20fill='%23F9BD66'/%3E%3C/svg%3E"
@@ -22,11 +22,12 @@
 
     <block name="content"></block>
 
-    <include src="inc/footer.html"></include>
+    <block name="footer">
+      <include src="inc/footer.html"></include>
+    </block>
 
     <include src="inc/modal.html"></include>
 
-    <script src="assets/vendor.min.js"></script>
-    <script src="assets/theme.min.js"></script>
+    <script src="/assets/theme.min.js"></script>
   </body>
 </html>

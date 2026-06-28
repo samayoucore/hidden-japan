@@ -1,0 +1,459 @@
+<extends src="inc/base.html">
+  <block name="title">Маршруты по другой Японии — Hidden Japan</block>
+  <block name="content">
+    <main class="routes-page">
+      <section class="routes-hero" aria-labelledby="routes-hero-title">
+        <div class="routes-hero__media" aria-hidden="true">
+          <img
+            src="/assets/images/routes/tokyo-rain.jpg"
+            alt=""
+            width="512"
+            height="512"
+          />
+        </div>
+        <div class="routes-hero__word" aria-hidden="true">ROUTES</div>
+        <div class="routes-hero__vertical" aria-hidden="true">静かな旅 / hidden routes</div>
+        <div class="container">
+          <div class="routes-hero__content">
+            <span class="section-kicker">Hidden routes / 01</span>
+            <h1 id="routes-hero-title">Маршруты по другой Японии</h1>
+            <p class="routes-hero__lead">
+              Готовые идеи путешествий, которые можно адаптировать под ваши
+              даты, интересы, бюджет и темп.
+            </p>
+            <p class="routes-hero__note">
+              От ночного Токио до северных островов и горных онсэнов
+            </p>
+          </div>
+
+          <div class="routes-hero__meta" aria-label="Декоративные координаты маршрутов">
+            <span>35.6762° N</span>
+            <span>139.6503° E</span>
+            <span>Route archive / 06 scenes</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="routes-catalog" data-routes-catalog aria-labelledby="routes-catalog-title">
+        <div class="container">
+          <div class="routes-catalog__header">
+            <span class="section-kicker">Select by mood</span>
+            <h2 id="routes-catalog-title">Выберите настроение маршрута</h2>
+            <p>
+              Фильтры помогают сузить выбор, но каждый маршрут можно пересобрать
+              под собственный ритм поездки.
+            </p>
+          </div>
+
+          <div class="routes-filter" aria-label="Фильтры маршрутов">
+            <div class="routes-filter__column routes-filter__column--duration">
+              <span class="routes-filter__label">Длительность</span>
+              <div class="routes-filter__group" aria-label="Продолжительность">
+                <button type="button" class="routes-filter__button" data-route-duration="5-7" aria-pressed="false">
+                  <span>5-7 дней</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+                </button>
+                <button type="button" class="routes-filter__button" data-route-duration="8-10" aria-pressed="false">
+                  <span>8-10 дней</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+                </button>
+                <button type="button" class="routes-filter__button" data-route-duration="11-14" aria-pressed="false">
+                  <span>11-14 дней</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="routes-filter__column routes-filter__column--mood">
+              <span class="routes-filter__label">Настроение</span>
+              <div class="routes-filter__group" aria-label="Настроение маршрута">
+              <button type="button" class="routes-filter__button is-active" data-route-filter="all" aria-pressed="true">
+                <span>Все маршруты</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="night" aria-pressed="false">
+                <span>Ночная Япония</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="quiet" aria-pressed="false">
+                <span>Тихая Япония</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="north" aria-pressed="false">
+                <span>Север</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="mountains" aria-pressed="false">
+                <span>Горы и онсэны</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="islands" aria-pressed="false">
+                <span>Острова</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              <button type="button" class="routes-filter__button" data-route-filter="culture" aria-pressed="false">
+                <span>Культура</span><span class="routes-filter__remove" aria-hidden="true">×</span>
+              </button>
+              </div>
+            </div>
+          </div>
+
+          <article class="route-featured">
+            <a class="route-featured__media" href="/routes/?mood=north" aria-label="Показать северные маршруты">
+              <img
+                src="/assets/images/routes/hokkaido-silence.jpg"
+                alt="Заснеженная станция и северный поезд в Хоккайдо"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+            </a>
+            <div class="route-featured__content">
+              <span class="route-featured__label">Featured route / North Japan</span>
+              <h3>Hokkaido Silence</h3>
+              <p>
+                Снег, северные поезда, озёра, маленькие города и горячие
+                источники вдали от туристического шума.
+              </p>
+              <dl class="route-featured__facts">
+                <div>
+                  <dt>Длительность</dt>
+                  <dd>10 дней</dd>
+                </div>
+                <div>
+                  <dt>Лучший сезон</dt>
+                  <dd>зима</dd>
+                </div>
+                <div>
+                  <dt>Маршрут</dt>
+                  <dd>Саппоро · Отару · Биэй</dd>
+                </div>
+                <div>
+                  <dt>Ритм</dt>
+                  <dd>Slow travel</dd>
+                </div>
+                <div>
+                  <dt>Формат</dt>
+                  <dd>Для пары или соло-поездки</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="hj-button hj-button--primary"
+                data-modal-open="consultation"
+                data-service-title="Hokkaido Silence"
+              >
+                Исследовать маршрут
+              </button>
+            </div>
+          </article>
+
+          <div class="routes-grid" aria-live="polite">
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="night culture"
+              data-duration="5-7"
+            >
+              <a class="route-card__media" href="/routes/tokyo-after-dark/" aria-label="Подробнее о маршруте Tokyo After Dark">
+                <img
+                  src="/assets/images/routes/tokyo-after-dark.jpg"
+                  alt="Ночная токийская улица с неоновыми вывесками после дождя"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>01</span>
+                  <span>Ночная Япония · Культура</span>
+                </div>
+                <h3>Tokyo After Dark</h3>
+                <p>
+                  Ночной Токио, неоновые улицы, маленькие бары, виниловые
+                  магазины, аркады и поздние поезда.
+                </p>
+                <div class="route-card__meta">
+                  <span>7 дней</span>
+                  <span>Круглый год</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Tokyo</span>
+                  <span>Night</span>
+                  <span>Music</span>
+                  <span>Neon</span>
+                </div>
+                <a class="route-card__link" href="/routes/tokyo-after-dark/">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="quiet culture"
+              data-duration="5-7"
+            >
+              <a class="route-card__media" href="/routes/?mood=quiet" aria-label="Показать тихие маршруты">
+                <img
+                  src="/assets/images/routes/quiet-kyoto.jpg"
+                  alt="Тихий сад и храм в Киото в тёплом вечернем свете"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>02</span>
+                  <span>Тихая Япония · Культура</span>
+                </div>
+                <h3>Quiet Kyoto</h3>
+                <p>
+                  Храмы, сады, чайные дома и прогулки по старым районам Киото
+                  без спешки и туристической гонки.
+                </p>
+                <div class="route-card__meta">
+                  <span>6 дней</span>
+                  <span>Весна · Осень</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Kyoto</span>
+                  <span>Temples</span>
+                  <span>Tea</span>
+                  <span>Gardens</span>
+                </div>
+                <a class="route-card__link" href="/routes/?mood=quiet">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="north mountains"
+              data-duration="8-10"
+            >
+              <a class="route-card__media" href="/routes/?mood=north" aria-label="Показать северные маршруты">
+                <img
+                  src="/assets/images/routes/hokkaido-silence.jpg"
+                  alt="Северный поезд на заснеженной станции Хоккайдо"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>03</span>
+                  <span>Север · Горы и онсэны</span>
+                </div>
+                <h3>Hokkaido Silence</h3>
+                <p>
+                  Северная Япония, снег, озёра, небольшие города, поезда и
+                  горячие источники.
+                </p>
+                <div class="route-card__meta">
+                  <span>10 дней</span>
+                  <span>Зима</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Hokkaido</span>
+                  <span>Winter</span>
+                  <span>Onsen</span>
+                  <span>Trains</span>
+                </div>
+                <a class="route-card__link" href="/routes/?mood=north">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="mountains quiet"
+              data-duration="8-10"
+            >
+              <a class="route-card__media" href="/routes/?mood=mountains" aria-label="Показать горные маршруты">
+                <img
+                  src="/assets/images/routes/mountain-onsen.jpg"
+                  alt="Горный онсэн в тумане и вечернем свете"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>04</span>
+                  <span>Горы и онсэны · Тихая Япония</span>
+                </div>
+                <h3>Mountain Onsen</h3>
+                <p>
+                  Горные рёканы, горячие источники, леса, туман и деревни, в
+                  которых можно отключиться от городского шума.
+                </p>
+                <div class="route-card__meta">
+                  <span>8 дней</span>
+                  <span>Осень · Зима</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Ryokan</span>
+                  <span>Mountains</span>
+                  <span>Onsen</span>
+                  <span>Slow</span>
+                </div>
+                <a class="route-card__link" href="/routes/?mood=mountains">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="islands culture"
+              data-duration="8-10"
+            >
+              <a class="route-card__media" href="/routes/?mood=islands" aria-label="Показать островные маршруты">
+                <img
+                  src="/assets/images/routes/island-art-route.jpg"
+                  alt="Паром и острова во внутреннем море Японии на закате"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>05</span>
+                  <span>Острова · Культура</span>
+                </div>
+                <h3>Island Art Route</h3>
+                <p>
+                  Острова, море, паромы, современное искусство, небольшие кафе
+                  и спокойный островной ритм.
+                </p>
+                <div class="route-card__meta">
+                  <span>9 дней</span>
+                  <span>Весна · Лето</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Islands</span>
+                  <span>Art</span>
+                  <span>Sea</span>
+                  <span>Naoshima</span>
+                </div>
+                <a class="route-card__link" href="/routes/?mood=islands">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article
+              class="route-card"
+              data-route-card
+              data-categories="quiet culture"
+              data-duration="11-14"
+            >
+              <a class="route-card__media" href="/routes/?mood=quiet" aria-label="Показать тихие маршруты">
+                <img
+                  src="/assets/images/routes/old-streets-of-japan.jpg"
+                  alt="Старая японская улица с деревянными домами вечером"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </a>
+              <div class="route-card__body">
+                <div class="route-card__topline">
+                  <span>06</span>
+                  <span>Тихая Япония · Культура</span>
+                </div>
+                <h3>Old Streets of Japan</h3>
+                <p>
+                  Старые города, деревянная архитектура, ремесленные кварталы,
+                  локальная кухня и традиционные гостиницы.
+                </p>
+                <div class="route-card__meta">
+                  <span>12 дней</span>
+                  <span>Весна · Осень</span>
+                </div>
+                <div class="route-tags" aria-label="Теги маршрута">
+                  <span>Old Towns</span>
+                  <span>Craft</span>
+                  <span>Ryokan</span>
+                  <span>Local</span>
+                </div>
+                <a class="route-card__link" href="/routes/?mood=quiet">Подробнее <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="routes-empty" data-route-empty hidden>
+            <span>Empty route selection</span>
+            <p>Такого сочетания пока нет. Сбросьте фильтры или оставьте заявку, и мы соберём маршрут вручную.</p>
+            <button type="button" class="hj-button hj-button--ghost" data-route-reset>
+              Показать все маршруты
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="routes-atmosphere" aria-labelledby="routes-atmosphere-title">
+        <div class="routes-atmosphere__image" aria-hidden="true">
+          <img
+            src="/assets/images/routes/mountain-onsen.jpg"
+            alt=""
+            width="512"
+            height="512"
+            loading="lazy"
+          />
+        </div>
+        <div class="container">
+          <div class="routes-atmosphere__content">
+            <span class="section-kicker">Маршрут не обязан выбирать только одну Японию</span>
+            <h2 id="routes-atmosphere-title">
+              Один маршрут может объединить ночной Токио, старый город, горный
+              онсэн и несколько дней полной тишины.
+            </h2>
+            <p>
+              Мы собираем поездку как сценарий: у каждого фрагмента есть своё
+              настроение, темп и роль в общем маршруте.
+            </p>
+          </div>
+          <div class="routes-atmosphere__cards">
+            <article>
+              <span>01</span>
+              <h3>Ночная сцена</h3>
+              <p>Неон, музыка, поздние поезда и районы, которые оживают после заката.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Старый город</h3>
+              <p>Деревянные улицы, ремёсла, маленькие гостиницы и спокойные утренние прогулки.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Горный онсэн</h3>
+              <p>Пауза между городами: горячий источник, туман, рёкан и вечер без расписания.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Тишина</h3>
+              <p>Дни без гонки за точками на карте, чтобы маршрут запомнился ритмом.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="routes-cta" aria-labelledby="routes-cta-title">
+        <div class="container">
+          <div class="routes-cta__panel">
+            <span class="section-kicker">Custom route</span>
+            <h2 id="routes-cta-title">Не нашли свою Японию?</h2>
+            <p>
+              Расскажите, какое путешествие вы представляете, и мы соберём
+              маршрут специально для вас.
+            </p>
+            <button
+              type="button"
+              class="hj-button hj-button--primary"
+              data-modal-open="consultation"
+              data-service-title="Индивидуальный маршрут Hidden Japan"
+            >
+              Подобрать маршрут
+            </button>
+          </div>
+        </div>
+      </section>
+      <include src="inc/footer.html"></include>
+    </main>
+  </block>
+  <block name="footer"></block>
+</extends>

@@ -191,16 +191,19 @@ function initCooperationFlow() {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
         }
       });
     },
     {
-      root: flow,
-      threshold: 0.42,
+      root: null,
+      rootMargin: "0px 0px -12% 0px",
+      threshold: 0.24,
     }
   );
 
-  steps.forEach(function (step) {
+  steps.forEach(function (step, index) {
+    step.style.setProperty("--step-delay", index * 90 + "ms");
     observer.observe(step);
   });
 }

@@ -1,0 +1,84 @@
+.hj-home-flow {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    linear-gradient(180deg,
+      #0b0a06 0%,
+      #12100d 16%,
+      #17120e 34%,
+      #120f0c 54%,
+      #0b0907 78%,
+      #050403 88%,
+      #010101 100%);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg,
+        rgba(249, 189, 102, 0.035) 0%,
+        transparent 24%,
+        rgba(92, 85, 104, 0.07) 56%,
+        transparent 100%),
+      linear-gradient(180deg,
+        rgba(246, 233, 214, 0.018) 0%,
+        transparent 34%,
+        rgba(0, 0, 0, 0.18) 100%);
+  }
+
+  > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.hj-home-flow {
+  .hj-intro-manifest,
+  .route-mixer,
+  .cooperation,
+  .route-of-month-section,
+  .projects,
+  .route-control,
+  .reviews,
+  .footer {
+    background: transparent;
+  }
+
+  .hj-bridge-marquee {
+    z-index: 2;
+  }
+}
+
+body.home-page {
+  background: #010101;
+}
+
+body.home-page .footer {
+  margin-top: 0;
+  background: transparent;
+}
+
+body.home-page .footer__panel {
+  background:
+    linear-gradient(135deg, rgba(4, 4, 3, 0.88), rgba(14, 12, 10, 0.58));
+}
+
+@media (max-width: 420px) {
+  .hj-home-flow {
+    .hj-intro-manifest,
+    .route-mixer,
+    .cooperation,
+    .route-of-month-section,
+    .projects,
+    .route-control,
+    .reviews,
+    .footer {
+      padding-top: 58px;
+      padding-bottom: 72px;
+    }
+  }
+}

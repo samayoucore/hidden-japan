@@ -1,0 +1,527 @@
+<extends src="inc/base.html">
+  <block name="title">Tokyo After Dark — Hidden Japan</block>
+  <block name="content">
+    <main class="route-detail route-detail--tokyo">
+      <section class="route-hero" aria-labelledby="route-hero-title">
+        <div class="route-hero__media" aria-hidden="true">
+          <img
+            src="/assets/images/routes/tokyo-after-dark.jpg"
+            alt=""
+            width="512"
+            height="512"
+          />
+        </div>
+        <div class="route-hero__word" aria-hidden="true">AFTER DARK</div>
+        <div class="route-hero__vertical" aria-hidden="true">Tokyo night route / 35.6762° N</div>
+        <div class="container">
+          <div class="route-hero__content">
+            <span class="section-kicker">Route 01 / Night Japan</span>
+            <p class="route-hero__number" aria-hidden="true">01</p>
+            <h1 id="route-hero-title">Tokyo After Dark</h1>
+            <p class="route-hero__subtitle">Токио после заката</p>
+            <p class="route-hero__lead">
+              Семь дней в городе, который полностью меняется после заката:
+              неоновые улицы, маленькие бары, виниловые магазины, аркады и
+              поздние поезда.
+            </p>
+            <ul class="route-hero__meta" aria-label="Параметры маршрута">
+              <li>7 дней</li>
+              <li>Токио</li>
+              <li>Круглый год</li>
+              <li>Соло · Пара · Друзья</li>
+              <li>Средний темп</li>
+            </ul>
+            <div class="route-hero__actions">
+              <button
+                type="button"
+                class="hj-button hj-button--primary"
+                data-modal-open="consultation"
+                data-service-title="Tokyo After Dark"
+              >
+                Хочу такой маршрут
+              </button>
+              <a class="hj-button hj-button--ghost" href="#program">Посмотреть программу</a>
+            </div>
+          </div>
+          <a class="route-hero__scroll" href="#route-intro" aria-label="Перейти к описанию маршрута">
+            <span></span>
+            Scroll
+          </a>
+        </div>
+      </section>
+
+      <section class="route-intro" id="route-intro" aria-labelledby="route-intro-title">
+        <div class="container">
+          <div class="route-intro__copy">
+            <span class="section-kicker">Tokyo narrative</span>
+            <h2 id="route-intro-title">Город, который начинается после заката</h2>
+            <p>
+              Этот маршрут создан для тех, кто хочет увидеть Токио не только
+              через известные достопримечательности, но через свет, звук и ритм
+              ночного города. Здесь будут популярные районы, но основное
+              внимание уделено небольшим улицам, локальным заведениям, музыке и
+              местам, которые оживают после заката.
+            </p>
+            <blockquote>
+              Не пытаться увидеть весь Токио. Найти в нём несколько мест, куда
+              захочется вернуться.
+            </blockquote>
+          </div>
+          <figure class="route-intro__artifact">
+            <img
+              src="/assets/images/routes/tokyo-vinyl.jpg"
+              alt="Виниловый магазин и музыкальный бар в ночном Токио"
+              width="512"
+              height="512"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Late map note</span>
+              Shimokitazawa · Koenji · Shinjuku
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="route-facts" aria-labelledby="route-facts-title">
+        <div class="container">
+          <div class="route-section-heading">
+            <span class="section-kicker">Route properties</span>
+            <h2 id="route-facts-title">Основные характеристики</h2>
+          </div>
+          <dl class="route-facts__grid">
+            <div class="route-fact">
+              <dt><span>01</span>Настроение</dt>
+              <dd>Неон, музыка и ночной город</dd>
+            </div>
+            <div class="route-fact">
+              <dt><span>02</span>Темп</dt>
+              <dd>Спокойный днём, активный вечером</dd>
+            </div>
+            <div class="route-fact">
+              <dt><span>03</span>Формат</dt>
+              <dd>Индивидуально или небольшой компанией</dd>
+            </div>
+            <div class="route-fact">
+              <dt><span>04</span>Лучший сезон</dt>
+              <dd>Осень и весна</dd>
+            </div>
+            <div class="route-fact">
+              <dt><span>05</span>Основная локация</dt>
+              <dd>Токио и его локальные районы</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="route-program" id="program" data-route-program aria-labelledby="route-program-title">
+        <div class="container">
+          <div class="route-program__header">
+            <span class="section-kicker">7 nights scenario</span>
+            <h2 id="route-program-title">Семь дней после заката</h2>
+            <p>
+              Примерный сценарий маршрута. Финальная программа адаптируется под
+              даты, интересы и темп путешественника.
+            </p>
+          </div>
+
+          <div class="route-program__timeline">
+            <div class="route-program__rail" aria-hidden="true">
+              <span data-route-progress></span>
+            </div>
+
+            <article class="route-day is-active" data-route-day>
+              <div class="route-day__number">День 01</div>
+              <div class="route-day__content">
+                <h3>Мягкое знакомство</h3>
+                <p>
+                  Заселение, спокойная прогулка по району, первый вечерний
+                  маршрут и знакомство с транспортом ночного Токио.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day" data-route-day>
+              <div class="route-day__number">День 02</div>
+              <div class="route-day__content">
+                <h3>Shibuya After Dark</h3>
+                <p>
+                  Современный Токио, смотровая площадка, яркие улицы, небольшие
+                  переулки и заведения вдали от главного перекрёстка.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day route-day--with-image" data-route-day>
+              <figure class="route-day__image">
+                <img
+                  src="/assets/images/routes/tokyo-vinyl.jpg"
+                  alt="Виниловые пластинки и тёплый свет музыкального бара"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="route-day__number">День 03</div>
+              <div class="route-day__content">
+                <h3>Музыка и локальная культура</h3>
+                <p>
+                  Виниловые магазины, независимые книжные, небольшие галереи,
+                  музыкальные бары и вечер в районе Симокитадзава.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day" data-route-day>
+              <div class="route-day__number">День 04</div>
+              <div class="route-day__content">
+                <h3>Неоновые кварталы</h3>
+                <p>
+                  Аркады, игровые районы, вывески, поздние кафе, фотомаршрут и
+                  городские улицы после дождя.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day" data-route-day>
+              <div class="route-day__number">День 05</div>
+              <div class="route-day__content">
+                <h3>Медленное утро</h3>
+                <p>
+                  Свободная первая половина дня, локальная кофейня, спокойный
+                  район и вечер без жёсткого расписания.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day route-day--with-image" data-route-day>
+              <figure class="route-day__image">
+                <img
+                  src="/assets/images/routes/tokyo-rain.jpg"
+                  alt="Тихая токийская улица после дождя с огнями поездов"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="route-day__number">День 06</div>
+              <div class="route-day__content">
+                <h3>Hidden Tokyo</h3>
+                <p>
+                  Небольшие районы, локальные заведения, тихие улицы и места
+                  вдали от основных туристических направлений.
+                </p>
+              </div>
+            </article>
+
+            <article class="route-day" data-route-day>
+              <div class="route-day__number">День 07</div>
+              <div class="route-day__content">
+                <h3>Последняя прогулка</h3>
+                <p>
+                  Финальный свободный маршрут, покупки, любимые места и
+                  спокойное завершение путешествия.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-map" aria-labelledby="route-map-title">
+        <div class="container">
+          <div class="route-section-heading">
+            <span class="section-kicker">Decorative route map</span>
+            <h2 id="route-map-title">Схема ночного маршрута</h2>
+          </div>
+          <ol class="route-map__scheme">
+            <li>
+              <span>01</span>
+              <strong>Shibuya</strong>
+              <small>35.6595° N</small>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>Shimokitazawa</strong>
+              <small>Music stores</small>
+            </li>
+            <li>
+              <span>04</span>
+              <strong>Shinjuku</strong>
+              <small>Neon lanes</small>
+            </li>
+            <li>
+              <span>06</span>
+              <strong>Koenji</strong>
+              <small>Hidden bars</small>
+            </li>
+            <li>
+              <span>07</span>
+              <strong>Asakusa</strong>
+              <small>Late walk</small>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="route-gallery" aria-labelledby="route-gallery-title">
+        <div class="container">
+          <div class="route-section-heading">
+            <span class="section-kicker">Night fragments</span>
+            <h2 id="route-gallery-title">Галерея настроения</h2>
+          </div>
+          <div class="route-gallery__grid">
+            <figure class="route-gallery__item route-gallery__item--wide">
+              <img
+                src="/assets/images/routes/tokyo-after-dark.jpg"
+                alt="Ночная улица Токио с неоновыми вывесками и отражениями"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Golden Gai mood</figcaption>
+            </figure>
+            <figure class="route-gallery__item">
+              <img
+                src="/assets/images/routes/tokyo-vinyl.jpg"
+                alt="Виниловый магазин и бар с тёплым светом"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Shimokitazawa records</figcaption>
+            </figure>
+            <figure class="route-gallery__item">
+              <img
+                src="/assets/images/routes/tokyo-rain.jpg"
+                alt="Дождливая токийская улица рядом с железной дорогой"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Late train</figcaption>
+            </figure>
+            <figure class="route-gallery__item route-gallery__item--tall">
+              <img
+                src="/assets/images/routes/old-streets-of-japan.jpg"
+                alt="Старая японская улица с вечерними фонарями"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Old streets contrast</figcaption>
+            </figure>
+            <figure class="route-gallery__item">
+              <img
+                src="/assets/images/routes/quiet-kyoto.jpg"
+                alt="Тихий храмовый сад в мягком свете"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>Quiet morning option</figcaption>
+            </figure>
+            <figure class="route-gallery__item">
+              <img
+                src="/assets/images/routes/mountain-onsen.jpg"
+                alt="Горячий источник в горах и туман"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <figcaption>After Tokyo extension</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-includes" aria-labelledby="route-includes-title">
+        <div class="container">
+          <div class="route-includes__panel">
+            <div>
+              <span class="section-kicker">Что получает клиент</span>
+              <h2 id="route-includes-title">Вы получите</h2>
+              <ul>
+                <li>Маршрут по дням</li>
+                <li>Персональную карту</li>
+                <li>Рекомендации по районам</li>
+                <li>Подбор заведений</li>
+                <li>Транспортные подсказки</li>
+                <li>Варианты размещения</li>
+                <li>Свободные окна в программе</li>
+                <li>Сезонные рекомендации</li>
+              </ul>
+            </div>
+            <div>
+              <span class="section-kicker">Можно адаптировать</span>
+              <h2>Под ваш ритм</h2>
+              <ul>
+                <li>Продолжительность</li>
+                <li>Темп путешествия</li>
+                <li>Бюджет</li>
+                <li>Количество ночных активностей</li>
+                <li>Районы</li>
+                <li>Тип размещения</li>
+                <li>Интересы</li>
+                <li>Дополнительные поездки за пределы Токио</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-fit" aria-labelledby="route-fit-title">
+        <div class="container">
+          <div class="route-section-heading">
+            <span class="section-kicker">For whom</span>
+            <h2 id="route-fit-title">Кому подходит маршрут</h2>
+          </div>
+          <div class="route-fit__grid">
+            <article>
+              <span>01</span>
+              <h3>Любителям ночных городов</h3>
+              <p>
+                Тем, кому интересны свет, музыка, архитектура и городская
+                культура после заката.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Творческим путешественникам</h3>
+              <p>
+                Фотографам, музыкантам, дизайнерам и людям, которые ищут
+                визуальные впечатления.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Тем, кто не любит экскурсионную гонку</h3>
+              <p>
+                В маршруте остаётся время для самостоятельных прогулок, отдыха
+                и неожиданных открытий.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-price" aria-labelledby="route-price-title">
+        <div class="container">
+          <div class="route-price__card">
+            <div class="route-price__copy">
+              <span class="section-kicker">Format and price</span>
+              <h2 id="route-price-title">Персональная версия Tokyo After Dark</h2>
+              <p>
+                Готовая основа маршрута адаптируется под ваши даты, интересы,
+                бюджет и предпочтительный темп.
+              </p>
+              <ul>
+                <li>Маршрут на 7 дней</li>
+                <li>Адаптация под даты</li>
+                <li>Подбор районов и отелей</li>
+                <li>Персональная карта</li>
+                <li>Рекомендации по местам</li>
+                <li>Транспортная логика</li>
+                <li>Одна итерация корректировок</li>
+              </ul>
+            </div>
+            <div class="route-price__side">
+              <span>от 35 000 ₽</span>
+              <p>Финальная стоимость зависит от глубины проработки и дополнительных услуг.</p>
+              <button
+                type="button"
+                class="hj-button hj-button--primary"
+                data-modal-open="consultation"
+                data-service-title="Адаптация Tokyo After Dark"
+              >
+                Адаптировать маршрут
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-similar" aria-labelledby="route-similar-title">
+        <div class="container">
+          <div class="route-section-heading">
+            <span class="section-kicker">Related routes</span>
+            <h2 id="route-similar-title">Похожие маршруты</h2>
+          </div>
+          <div class="route-similar__grid">
+            <article>
+              <img
+                src="/assets/images/routes/quiet-kyoto.jpg"
+                alt="Храмовый сад Киото в тёплом свете"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <div>
+                <span>Тихая Япония · 6 дней</span>
+                <h3>Quiet Kyoto</h3>
+                <p>Храмы, сады, чайные дома и спокойные прогулки по старым районам.</p>
+                <a href="/routes/?mood=quiet">В каталог <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article>
+              <img
+                src="/assets/images/routes/old-streets-of-japan.jpg"
+                alt="Старая японская улица с деревянными домами"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <div>
+                <span>Культура · 12 дней</span>
+                <h3>Old Streets of Japan</h3>
+                <p>Деревянная архитектура, ремесленные кварталы и локальная кухня.</p>
+                <a href="/routes/?mood=culture">В каталог <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article>
+              <img
+                src="/assets/images/routes/island-art-route.jpg"
+                alt="Паром рядом с островами во внутреннем море"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <div>
+                <span>Острова · 9 дней</span>
+                <h3>Island Art Route</h3>
+                <p>Море, паромы, современное искусство и спокойный островной ритм.</p>
+                <a href="/routes/?mood=islands">В каталог <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-final" aria-labelledby="route-final-title">
+        <div class="container">
+          <div class="route-final__panel">
+            <span class="section-kicker">Next route</span>
+            <h2 id="route-final-title">Ночной Токио может стать только началом</h2>
+            <p>
+              Добавим к маршруту старые города, горный рёкан, Киото или
+              несколько дней у моря.
+            </p>
+            <div class="route-final__actions">
+              <button
+                type="button"
+                class="hj-button hj-button--primary"
+                data-modal-open="consultation"
+                data-service-title="Собрать путешествие после Tokyo After Dark"
+              >
+                Собрать своё путешествие
+              </button>
+              <a class="hj-button hj-button--ghost" href="/routes/">Вернуться ко всем маршрутам</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <include src="inc/footer.html"></include>
+    </main>
+  </block>
+  <block name="footer"></block>
+</extends>
